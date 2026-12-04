@@ -131,19 +131,3 @@ Nexo360 utiliza una arquitectura cliente-servidor MERN (MongoDB, Express.js, Rea
 - **Capa de persistencia:** implementada mediante MongoDB y Mongoose. Gestiona el almacenamiento, la consulta y la actualización de la información.
 
 La infraestructura contempla Docker Compose para la contenerización de los servicios, Nginx como servidor web y proxy inverso en producción, y SMTP para el envío de correos transaccionales.
-
-```mermaid
-flowchart TD
-    U["Estudiantes, coordinadores y administradores"]
-    R["Frontend: React + Vite + Tailwind CSS"]
-    E["Backend: Node.js + Express.js"]
-    M[("MongoDB + Mongoose")]
-    S["Servidor SMTP"]
-
-    U --> R
-    R -->|"API REST / JSON / JWT"| E
-    E -->|"Consultas y persistencia"| M
-    E -->|"TLS / STARTTLS"| S
-```
-
-Las integraciones directas con servicios institucionales y el despliegue productivo definitivo están condicionados a las autorizaciones y configuraciones correspondientes de Duoc UC.
