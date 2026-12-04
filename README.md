@@ -1,10 +1,5 @@
 # Nexo360
 
-**Proyecto Capstone | Ingeniería en Informática**  
-Duoc UC — Sede Alameda, 2026
-
----
-
 ## Nombre del proyecto
 
 Nexo360: Plataforma web accesible de orientación y centralización de trámites y servicios digitales de Duoc UC.
