@@ -1,0 +1,1537 @@
+[
+  {
+    "email": "an.ordenesd@duocuc.cl",
+    "fullName": "Angelo Órdenes",
+    "role": "estudiante",
+    "roleLabel": "Estudiante Regular Duoc UC",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Estudiante regular activo",
+    "attendanceRate": 88.9,
+    "hasUsedSimulator": false,
+    "simulatorUsageCount": 0,
+    "rut": "21.458.912-K",
+    "career": "Analista Programador Computacional",
+    "campus": "Sede Alameda",
+    "address": "Por actualizar",
+    "personalEmail": "angelo.ordenes.duoc@gmail.com",
+    "phone": "+56 9 8451 2290",
+    "emergencyContact": "Contacto Familiar",
+    "emergencyPhone": "+56 9 1234 5678",
+    "tutorParAsignado": "Inclusión y Bienestar Duoc UC",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY1101",
+        "nombre": "Fundamentos de Arquitectura",
+        "seccion": "001D",
+        "creditos": 10,
+        "attendanceRate": 76.5,
+        "porcentajeAsistencia": 76.5,
+        "clasesRegistradas": 20,
+        "asistencias": 15,
+        "profesor": "Rodrigo Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "PRY1102",
+        "nombre": "Taller de Programación",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 85,
+        "porcentajeAsistencia": 85,
+        "clasesRegistradas": 20,
+        "asistencias": 17,
+        "profesor": "Claudia Muñoz",
+        "sala": "Laboratorio TI 202"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY1101",
+        "courseName": "Fundamentos de Arquitectura",
+        "totalSessions": 20,
+        "attendedSessions": 15,
+        "attendancePercentage": 76.5,
+        "consecutiveAbsences": 2,
+        "lateCount": 3,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "PRY1102",
+        "courseName": "Taller de Programación",
+        "totalSessions": 20,
+        "attendedSessions": 17,
+        "attendancePercentage": 85,
+        "consecutiveAbsences": 0,
+        "lateCount": 1,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "LEVEL_1_PREVENTIVE",
+      "assignedTo": "Consejería Académica Sede Alameda",
+      "slaDeadline": "2026-11-20T12:00:00.000Z",
+      "status": "PENDING",
+      "notes": "Alerta preventiva: 2 inasistencias consecutivas y asistencia en 76.5% en Fundamentos de Arquitectura. Monitorear próxima sesión.",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "c.guzman@duocuc.cl",
+    "fullName": "Cristian Guzmán",
+    "role": "admin",
+    "roleLabel": "Administrador del Sistema Nexo360",
+    "isPaedis": true,
+    "academicStatus": "activo",
+    "statusReason": "Estudiante y Administrador General Nexo360",
+    "attendanceRate": 88.9,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 6,
+    "rut": "19.276.735-0",
+    "career": "Ingeniería en Informática",
+    "campus": "Sede Alameda",
+    "address": "Las Moreras 12196",
+    "personalEmail": "cristian.david.g123@gmail.com",
+    "phone": "+56 9 3016 6745",
+    "emergencyContact": "María Guzmán (Madre)",
+    "emergencyPhone": "+56 9 1234 5678",
+    "tutorParAsignado": "Coordinación PAEDIS Duoc UC",
+    "diagnosticoDeclarado": "Ajuste Sensorial y Visual",
+    "ajustesAprobados": [
+      {
+        "tipo": "Tiempo Adicional",
+        "descripcion": "50% de tiempo adicional en certámenes y evaluaciones teóricas"
+      },
+      {
+        "tipo": "Material Digital Accesible",
+        "descripcion": "Entrega de material en formatos compatibles con lectores de pantalla"
+      },
+      {
+        "tipo": "Mobiliario y Aula",
+        "descripcion": "Ubicación preferencial en primera fila y salas de estudio adaptadas"
+      }
+    ],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Sin intervención requerida",
+      "slaDeadline": null,
+      "status": "RESOLVED",
+      "notes": "Rendimiento óptimo y asistencia superior al 85% en todas las asignaturas inscritas.",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "d.diaz@duocuc.cl",
+    "fullName": "Daniela Díaz",
+    "role": "admin",
+    "roleLabel": "Administradora del Sistema Nexo360",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Administradora General de la Plataforma Nexo360",
+    "attendanceRate": 100,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 4,
+    "rut": "18.765.432-1",
+    "career": "Dirección de Servicios Digitales TI • Administración Nexo360",
+    "campus": "Sede Alameda",
+    "address": "Av. España 8, Santiago",
+    "personalEmail": "daniela.diaz.admin@gmail.com",
+    "phone": "+56 9 9876 5432",
+    "emergencyContact": "Contacto TI Central Duoc UC",
+    "emergencyPhone": "+56 2 2999 3862",
+    "tutorParAsignado": "Administración y Gestión de Plataforma",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "d.rojas@duocuc.cl",
+    "fullName": "Daniela Rojas",
+    "role": "estudiante_paedis",
+    "roleLabel": "Estudiante Regular • PAEDIS",
+    "isPaedis": true,
+    "academicStatus": "activo",
+    "statusReason": "Estudiante regular activa con ajustes PAEDIS vigentes",
+    "attendanceRate": 91.5,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 4,
+    "rut": "20.145.892-3",
+    "career": "Ingeniería en Informática",
+    "campus": "Sede Alameda",
+    "address": "Av. Libertador Bernardo O’Higgins 2150, Santiago",
+    "personalEmail": "daniela.rojas.cap@gmail.com",
+    "phone": "+56 9 8412 3390",
+    "emergencyContact": "Roberto Rojas (Padre)",
+    "emergencyPhone": "+56 9 7741 2201",
+    "tutorParAsignado": "Valentina Soto (Tutor PAR)",
+    "diagnosticoDeclarado": "Ajuste de Carga Cognitiva y Evaluación",
+    "ajustesAprobados": [
+      {
+        "tipo": "Material Anticipado",
+        "descripcion": "Disponibilidad de presentaciones y guías en AVA al menos 48 horas antes de la clase"
+      },
+      {
+        "tipo": "Adecuación de Evaluación",
+        "descripcion": "Instrucciones desglosadas paso a paso y validación de comprensión con el docente"
+      }
+    ],
+    "accessibilityPreferences": {
+      "fontSize": "large",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "CSY8301",
+        "nombre": "Calidad de Software",
+        "seccion": "001D",
+        "creditos": 10,
+        "attendanceRate": 92,
+        "porcentajeAsistencia": 92,
+        "clasesRegistradas": 25,
+        "asistencias": 23,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 301"
+      },
+      {
+        "sigla": "BDY8201",
+        "nombre": "Gestión de Bases de Datos Avanzadas",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 91,
+        "porcentajeAsistencia": 91,
+        "clasesRegistradas": 28,
+        "asistencias": 25,
+        "profesor": "Hernán Silva",
+        "sala": "Laboratorio TI 105"
+      },
+      {
+        "sigla": "ASY9001",
+        "nombre": "Proyecto Capstone",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 91.5,
+        "porcentajeAsistencia": 91.5,
+        "clasesRegistradas": 26,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "CSY8301",
+        "courseName": "Calidad de Software",
+        "totalSessions": 25,
+        "attendedSessions": 18,
+        "attendancePercentage": 72,
+        "consecutiveAbsences": 3,
+        "lateCount": 1,
+        "missedKeySession": false,
+        "paedisJustified": true
+      },
+      {
+        "courseCode": "BDY8201",
+        "courseName": "Gestión de Bases de Datos Avanzadas",
+        "totalSessions": 28,
+        "attendedSessions": 25,
+        "attendancePercentage": 89.3,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Proyecto Capstone",
+        "totalSessions": 26,
+        "attendedSessions": 24,
+        "attendancePercentage": 92.3,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "PAEDIS_JUSTIFIED",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": "2026-11-21T18:00:00.000Z",
+      "status": "IN_PROGRESS",
+      "notes": "Ajuste razonable aplicado: Inasistencias justificadas por control médico PAEDIS. Docente notificado y material de clase compartido.",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "m.contreras@duocuc.cl",
+    "fullName": "Matías Contreras",
+    "role": "estudiante",
+    "roleLabel": "Estudiante Regular",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Alerta temprana: Asistencia en 67.4% (Riesgo de RI)",
+    "attendanceRate": 67.4,
+    "hasUsedSimulator": false,
+    "simulatorUsageCount": 0,
+    "rut": "21.304.118-7",
+    "career": "Analista Programador Computacional",
+    "campus": "Sede Alameda",
+    "address": "Av. Libertador Bernardo O’Higgins 2221, Santiago",
+    "personalEmail": "matias.contreras.dev@gmail.com",
+    "phone": "+56 9 6523 8910",
+    "emergencyContact": "Carolina Silva (Madre)",
+    "emergencyPhone": "+56 9 6111 4520",
+    "tutorParAsignado": "Sin tutor asignado",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": false
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "PWY2101",
+        "nombre": "Programación Web Frontend",
+        "seccion": "003D",
+        "creditos": 10,
+        "attendanceRate": 64,
+        "porcentajeAsistencia": 64,
+        "clasesRegistradas": 25,
+        "asistencias": 16,
+        "profesor": "Ignacio Fuentes",
+        "sala": "Laboratorio TI 402"
+      },
+      {
+        "sigla": "BDY2201",
+        "nombre": "Bases de Datos Relacionales",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 68,
+        "porcentajeAsistencia": 68,
+        "clasesRegistradas": 28,
+        "asistencias": 19,
+        "profesor": "Lorena Paredes",
+        "sala": "Laboratorio TI 205"
+      },
+      {
+        "sigla": "SOY2301",
+        "nombre": "Sistemas Operativos",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 70.2,
+        "porcentajeAsistencia": 70.2,
+        "clasesRegistradas": 26,
+        "asistencias": 18,
+        "profesor": "Marcelo Díaz",
+        "sala": "Laboratorio TI 101"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "PWY2101",
+        "courseName": "Programación Web Frontend",
+        "totalSessions": 25,
+        "attendedSessions": 16,
+        "attendancePercentage": 64,
+        "consecutiveAbsences": 3,
+        "lateCount": 2,
+        "missedKeySession": true,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "BDY2201",
+        "courseName": "Bases de Datos Relacionales",
+        "totalSessions": 28,
+        "attendedSessions": 19,
+        "attendancePercentage": 67.9,
+        "consecutiveAbsences": 2,
+        "lateCount": 1,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "SOY2301",
+        "courseName": "Sistemas Operativos",
+        "totalSessions": 26,
+        "attendedSessions": 18,
+        "attendancePercentage": 69.2,
+        "consecutiveAbsences": 1,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "LEVEL_2_CRITICAL",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": "2026-11-19T18:00:00.000Z",
+      "status": "PENDING",
+      "notes": "Alerta crítica: Inasistencias consecutivas >= 3 y asistencia bajo 75% en PWY2101. Requiere citación prioritaria a coordinación.",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "v.soto@duocuc.cl",
+    "fullName": "Valentina Soto",
+    "role": "tutor_par",
+    "roleLabel": "Estudiante • Tutora Par & Ley 21.790",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Estudiante tutora par activa y cuidadora acreditada",
+    "attendanceRate": 95,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 3,
+    "rut": "20.889.431-K",
+    "career": "Ingeniería en Administración Mención Gestión de Personas",
+    "campus": "Sede Alameda",
+    "address": "San Ignacio de Loyola 412, Santiago",
+    "personalEmail": "valentina.soto.tutor@gmail.com",
+    "phone": "+56 9 9120 4451",
+    "emergencyContact": "Jorge Soto (Hermano)",
+    "emergencyPhone": "+56 9 8832 1092",
+    "tutorParAsignado": "Tutora Par Activa • Red de Cuidadores Ley N° 21.790",
+    "diagnosticoDeclarado": "Estudiante Cuidadora Ley N° 21.790",
+    "ajustesAprobados": [
+      {
+        "tipo": "Flexibilidad Ley N° 21.790 (Estudiante Cuidadora)",
+        "descripcion": "Inscripción prioritaria de asignaturas y justificación por labores de cuidado acreditadas"
+      }
+    ],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "f.morales@duocuc.cl",
+    "fullName": "Felipe Morales",
+    "role": "estudiante",
+    "roleLabel": "Egresado Titulado",
+    "isPaedis": false,
+    "academicStatus": "titulado",
+    "statusReason": "Plan de estudios completado y titulación aprobada exitosamente",
+    "attendanceRate": 94,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 8,
+    "rut": "18.910.432-1",
+    "career": "Ingeniería en Informática",
+    "campus": "Sede Alameda",
+    "address": "Av. Matta 450, Santiago",
+    "personalEmail": "felipe.morales.ing@gmail.com",
+    "phone": "+56 9 7788 9900",
+    "emergencyContact": "Rosa Morales",
+    "emergencyPhone": "+56 9 7788 1122",
+    "tutorParAsignado": "Egresado",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "j.perez@duocuc.cl",
+    "fullName": "Juan Pérez Silva",
+    "role": "estudiante",
+    "roleLabel": "Estudiante en Deserción",
+    "isPaedis": false,
+    "academicStatus": "desercion",
+    "statusReason": "Dificultades económicas y sobrecarga laboral",
+    "attendanceRate": 48,
+    "hasUsedSimulator": false,
+    "simulatorUsageCount": 0,
+    "rut": "20.654.321-9",
+    "career": "Técnico en Telecomunicaciones",
+    "campus": "Sede Alameda",
+    "address": "Gorbea 1950, Santiago",
+    "personalEmail": "juan.perez.silva@gmail.com",
+    "phone": "+56 9 4433 2211",
+    "emergencyContact": "Marta Silva",
+    "emergencyPhone": "+56 9 4433 0000",
+    "tutorParAsignado": "Sin tutor asignado",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": false
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "RDY1101",
+        "nombre": "Fundamentos de Redes y Comunicaciones",
+        "seccion": "001D",
+        "creditos": 10,
+        "attendanceRate": 45,
+        "porcentajeAsistencia": 45,
+        "clasesRegistradas": 24,
+        "asistencias": 11,
+        "profesor": "Rodrigo Toro",
+        "sala": "Laboratorio Telecom 102"
+      },
+      {
+        "sigla": "TCY1201",
+        "nombre": "Telecomunicaciones Básicas",
+        "seccion": "002D",
+        "creditos": 8,
+        "attendanceRate": 51,
+        "porcentajeAsistencia": 51,
+        "clasesRegistradas": 22,
+        "asistencias": 11,
+        "profesor": "Víctor Mena",
+        "sala": "Laboratorio Telecom 104"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "RDY1101",
+        "courseName": "Fundamentos de Redes y Comunicaciones",
+        "totalSessions": 24,
+        "attendedSessions": 11,
+        "attendancePercentage": 45,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "TCY1201",
+        "courseName": "Telecomunicaciones Básicas",
+        "totalSessions": 22,
+        "attendedSessions": 11,
+        "attendancePercentage": 51,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "m.gomez@profesor.duoc.cl",
+    "fullName": "Mauricio Gómez Arratia",
+    "role": "profesor",
+    "roleLabel": "Profesor / Docente Titular",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Docente titular activo",
+    "attendanceRate": 100,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 2,
+    "rut": "13.452.901-2",
+    "career": "Escuela de Informática y Telecomunicaciones",
+    "campus": "Sede Alameda",
+    "address": "Av. España 8, Santiago Centro",
+    "personalEmail": "mauricio.gomez.docente@gmail.com",
+    "phone": "+56 9 7410 2288",
+    "emergencyContact": "Elena Arratia",
+    "emergencyPhone": "+56 9 7410 0001",
+    "tutorParAsignado": "Docente Guía Capstone • Receptor de Fichas de Ajustes Razonables PAEDIS",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "p.valenzuela@duoc.cl",
+    "fullName": "Patricia Valenzuela",
+    "role": "director",
+    "roleLabel": "Directora de Carrera",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Directora de carrera activa",
+    "attendanceRate": 100,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 1,
+    "rut": "11.892.340-5",
+    "career": "Dirección de Carreras Escuela de Informática",
+    "campus": "Sede Alameda",
+    "address": "Av. España 8, Piso 3 Dirección, Santiago",
+    "personalEmail": "p.valenzuela.dir@gmail.com",
+    "phone": "+56 9 5510 9080",
+    "emergencyContact": "Andrés Morales (Cónyuge)",
+    "emergencyPhone": "+56 9 5510 9081",
+    "tutorParAsignado": "Aprobación de Solicitudes Especiales, Continuidad y Ajustes Curriculares",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "r.mendez@duoc.cl",
+    "fullName": "Roberto Méndez",
+    "role": "subdirector",
+    "roleLabel": "Subdirector Académico",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Subdirector académico activo",
+    "attendanceRate": 100,
+    "hasUsedSimulator": false,
+    "simulatorUsageCount": 0,
+    "rut": "10.543.219-8",
+    "career": "Subdirección Académica Sede Alameda",
+    "campus": "Sede Alameda",
+    "address": "Av. España 8, Piso 4 Subdirección, Santiago",
+    "personalEmail": "roberto.mendez.acad@gmail.com",
+    "phone": "+56 9 4401 7721",
+    "emergencyContact": "Claudia Pinto",
+    "emergencyPhone": "+56 9 4401 7722",
+    "tutorParAsignado": "Supervisión de Normativa Académica, Excepciones RI y Equidad",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "coord.paedis@duoc.cl",
+    "fullName": "Coordinación PAEDIS",
+    "role": "coordinador_paedis",
+    "roleLabel": "Coordinadora PAEDIS e Inclusión",
+    "isPaedis": true,
+    "academicStatus": "activo",
+    "statusReason": "Coordinación de inclusión activa",
+    "attendanceRate": 100,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 5,
+    "rut": "15.678.234-1",
+    "career": "Unidad de Apoyo y Bienestar Estudiantil (PAEDIS)",
+    "campus": "Sede Alameda",
+    "address": "Av. España 8, Punto Estudiantil, Santiago",
+    "personalEmail": "paedis.alameda@duoc.cl",
+    "phone": "+56 9 9876 5432",
+    "emergencyContact": "Punto Estudiantil Alameda",
+    "emergencyPhone": "+56 9 9876 1111",
+    "tutorParAsignado": "Coordinación Institucional PAEDIS • Gestión de Fichas de Ajustes Razonables",
+    "diagnosticoDeclarado": "Coordinadora Institucional",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "c.herrera@duoc.cl",
+    "fullName": "Camila Herrera",
+    "role": "administrativo",
+    "roleLabel": "Jefa de Biblioteca y Financiamiento",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Jefa de financiamiento activa",
+    "attendanceRate": 100,
+    "hasUsedSimulator": false,
+    "simulatorUsageCount": 0,
+    "rut": "16.234.890-4",
+    "career": "Gestión de Financiamiento, TNE y Biblioteca Duoc UC",
+    "campus": "Sede Alameda",
+    "address": "Av. España 8, Hall Central, Santiago",
+    "personalEmail": "camila.herrera.gest@gmail.com",
+    "phone": "+56 9 3344 5566",
+    "emergencyContact": "Pedro Herrera",
+    "emergencyPhone": "+56 9 3344 0000",
+    "tutorParAsignado": "Soporte de Beneficios Estatales y Recursos Bibliográficos",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  {
+    "email": "admin.nexo360@duoc.cl",
+    "fullName": "Administrador Nexo360",
+    "role": "admin",
+    "roleLabel": "Administrador de la Plataforma TI",
+    "isPaedis": false,
+    "academicStatus": "activo",
+    "statusReason": "Superadministrador TI de Nexo360",
+    "attendanceRate": 100,
+    "hasUsedSimulator": true,
+    "simulatorUsageCount": 10,
+    "rut": "14.001.360-9",
+    "career": "Dirección de Servicios Digitales TI • Administración Nexo360",
+    "campus": "Sede Alameda",
+    "address": "Av. España 8, Sede Alameda Duoc UC, Santiago",
+    "personalEmail": "admin.ti.nexo360@gmail.com",
+    "phone": "+56 2 2354 0000",
+    "emergencyContact": "Mesa de Ayuda TI Duoc UC",
+    "emergencyPhone": "+56 2 2999 3862",
+    "tutorParAsignado": "Control Total de Usuarios, Roles, Métricas y Predicción de Deserción",
+    "diagnosticoDeclarado": "",
+    "ajustesAprobados": [],
+    "accessibilityPreferences": {
+      "fontSize": "normal",
+      "highContrast": false,
+      "dyslexicFont": false,
+      "reducedMotion": false,
+      "screenReaderOptimized": true
+    },
+    "enrolledCourses": [
+      {
+        "sigla": "ASY9001",
+        "nombre": "Taller de Aplicaciones Móviles (Capstone)",
+        "seccion": "001D",
+        "creditos": 12,
+        "attendanceRate": 88.9,
+        "porcentajeAsistencia": 88.9,
+        "clasesRegistradas": 27,
+        "asistencias": 24,
+        "profesor": "Mauricio Gómez Arratia",
+        "sala": "Laboratorio TI 302"
+      },
+      {
+        "sigla": "APY8101",
+        "nombre": "Arquitectura de Software Empresarial",
+        "seccion": "002D",
+        "creditos": 10,
+        "attendanceRate": 90,
+        "porcentajeAsistencia": 90,
+        "clasesRegistradas": 30,
+        "asistencias": 27,
+        "profesor": "Carlos Rojas Silva",
+        "sala": "Laboratorio TI 201"
+      },
+      {
+        "sigla": "EHY8201",
+        "nombre": "Ética Profesional y Ciudadanía",
+        "seccion": "001D",
+        "creditos": 8,
+        "attendanceRate": 92.5,
+        "porcentajeAsistencia": 92.5,
+        "clasesRegistradas": 20,
+        "asistencias": 18,
+        "profesor": "Patricia Valenzuela",
+        "sala": "Aula 405"
+      }
+    ],
+    "courseAttendance": [
+      {
+        "courseCode": "ASY9001",
+        "courseName": "Taller de Aplicaciones Móviles (Capstone)",
+        "totalSessions": 27,
+        "attendedSessions": 24,
+        "attendancePercentage": 88.9,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "APY8101",
+        "courseName": "Arquitectura de Software Empresarial",
+        "totalSessions": 30,
+        "attendedSessions": 27,
+        "attendancePercentage": 90,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      },
+      {
+        "courseCode": "EHY8201",
+        "courseName": "Ética Profesional y Ciudadanía",
+        "totalSessions": 20,
+        "attendedSessions": 18,
+        "attendancePercentage": 92.5,
+        "consecutiveAbsences": 0,
+        "lateCount": 0,
+        "missedKeySession": false,
+        "paedisJustified": false
+      }
+    ],
+    "satIntervention": {
+      "riskLevel": "NONE",
+      "assignedTo": "Coordinación PAEDIS",
+      "slaDeadline": null,
+      "status": "PENDING",
+      "notes": "",
+      "lastUpdated": "2026-11-17T08:00:00.000Z"
+    }
+  }
+]

@@ -1,0 +1,60 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Producción y compilación
+dist/
+build/
+coverage/
+backend/coverage/
+
+# Variables de entorno sensibles (Zero-Knowledge)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+mongo-keyfile
+*.keyfile
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Editores y SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos locales de Graphify
+graphify-out/
+.graphifyignore
+# Playwright CLI & output (may contain credentials/traces)
+.playwright/
+.playwright-cli/
+.playwright-mcp/
+playwright-test.mjs
+test-results/
+playwright-report/
+
+# Ponytail local
+*ponytail*
+
+# Antigravity y herramientas locales de agentes
+.agents/
+.gitattributes
+
+# Dependencias locales de herramientas en raíz (Playwright)
+/package.json
+/package-lock.json
+
+# Herramientas de análisis y guías internas
+/DEPLOY_VPS.md
+
+# Scripts utilitarios puntuales
+backend/scripts/syncPasswords.js

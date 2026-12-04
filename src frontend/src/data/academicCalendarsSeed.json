@@ -1,0 +1,2134 @@
+[
+  {
+    "year": 2026,
+    "resolution": "Calendario Académico Oficial Duoc UC 2026",
+    "sourceFileName": "calendario-academico-2026.pdf",
+    "tav": {
+      "start": "2026-01-05",
+      "end": "2026-02-06",
+      "close": "2026-02-09"
+    },
+    "winterRecess": {
+      "start": "2026-07-23",
+      "end": "2026-08-09"
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "code": "2026-1",
+        "label": "1° Semestre 2026",
+        "weekZeroStart": "2026-03-02",
+        "weekZeroEnd": "2026-03-07",
+        "prepStart": "2026-03-02",
+        "prepEnd": "2026-03-07",
+        "classesStart": "2026-03-09",
+        "classesEnd": "2026-07-21",
+        "examsStart": "2026-07-06",
+        "examsEnd": "2026-07-21",
+        "closeDate": "2026-07-22",
+        "withdrawalStart": "2026-03-09",
+        "withdrawalEnd": "2026-04-11",
+        "surveyStart": "2026-05-28",
+        "surveyEnd": "2026-06-20",
+        "riDate": "2026-07-04",
+        "totalWeeks": 18
+      },
+      {
+        "semester": 2,
+        "code": "2026-2",
+        "label": "2° Semestre 2026",
+        "weekZeroStart": null,
+        "weekZeroEnd": null,
+        "prepStart": "2026-08-03",
+        "prepEnd": "2026-08-08",
+        "classesStart": "2026-08-10",
+        "classesEnd": "2026-12-22",
+        "examsStart": "2026-12-07",
+        "examsEnd": "2026-12-22",
+        "closeDate": "2026-12-23",
+        "withdrawalStart": "2026-08-10",
+        "withdrawalEnd": "2026-09-12",
+        "surveyStart": "2026-10-26",
+        "surveyEnd": "2026-11-14",
+        "riDate": "2026-12-05",
+        "totalWeeks": 18
+      }
+    ],
+    "sections": [
+      {
+        "id": "matriculas",
+        "title": "Matrículas",
+        "items": [
+          {
+            "description": "Período Matrícula para Estudiantes de Inicio",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-10-02",
+              "end": "2026-03-31",
+              "displayStart": "jue 02-10-2025",
+              "displayEnd": "mar 31-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Postulación para Admisión Especial Externa",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-11-03",
+              "end": "2026-02-28",
+              "displayStart": "lun 03-11-2025",
+              "displayEnd": "sáb 28-02-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-05-04",
+              "end": "2026-08-31",
+              "displayStart": "lun 04-05-2026",
+              "displayEnd": "lun 31-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Matrícula Admisión Especial Externa",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-12-03",
+              "end": "2026-03-31",
+              "displayStart": "mié 03-12-2025",
+              "displayEnd": "mar 31-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-05-04",
+              "end": "2026-08-31",
+              "displayStart": "lun 04-05-2026",
+              "displayEnd": "lun 31-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Matrícula Admisión Especial Interna y Movimientos Internos",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-12-29",
+              "end": "2026-03-31",
+              "displayStart": "lun 29-12-2025",
+              "displayEnd": "mar 31-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-27",
+              "end": "2026-08-31",
+              "displayStart": "lun 27-07-2026",
+              "displayEnd": "lun 31-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Matrícula Reincorporaciones y Reintegros",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-11-03",
+              "end": "2026-03-31",
+              "displayStart": "lun 03-11-2025",
+              "displayEnd": "mar 31-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-05-04",
+              "end": "2026-08-31",
+              "displayStart": "lun 04-05-2026",
+              "displayEnd": "lun 31-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Ordinario de Matrícula para Estudiantes de Continuidad",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-12-01",
+              "end": "2026-01-12",
+              "displayStart": "lun 01-12-2025",
+              "displayEnd": "lun 12-01-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-01",
+              "end": "2026-07-27",
+              "displayStart": "mié 01-07-2026",
+              "displayEnd": "lun 27-07-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Extraordinario de Matrícula para Estudiantes de Continuidad",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-01-13",
+              "end": "2026-03-31",
+              "displayStart": "mar 13-01-2026",
+              "displayEnd": "mar 31-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-28",
+              "end": "2026-08-31",
+              "displayStart": "mar 28-07-2026",
+              "displayEnd": "lun 31-08-2026",
+              "singleDate": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "periodo-academico",
+        "title": "Período Académico",
+        "items": [
+          {
+            "description": "Período Semestre Cero Estudiantes de Inicio",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-12-01",
+              "end": "2026-03-09",
+              "displayStart": "lun 01-12-2025",
+              "displayEnd": "lun 09-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Inducción Estudiantes de Inicio (Semana cero)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-03-02",
+              "end": "2026-03-07",
+              "displayStart": "lun 02-03-2026",
+              "displayEnd": "sáb 07-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Preparación y Coordinación Académica",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-03-02",
+              "end": "2026-03-07",
+              "displayStart": "lun 02-03-2026",
+              "displayEnd": "sáb 07-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-08-03",
+              "end": "2026-08-08",
+              "displayStart": "lun 03-08-2026",
+              "displayEnd": "sáb 08-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Clases Temporada Académica Ordinaria",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-03-09",
+              "end": "2026-07-21",
+              "displayStart": "lun 09-03-2026",
+              "displayEnd": "mar 21-07-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-08-10",
+              "end": "2026-12-22",
+              "displayStart": "lun 10-08-2026",
+              "displayEnd": "mar 22-12-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Clases Temporada Académica Extraordinaria de Verano",
+            "tav": {
+              "start": "2026-01-05",
+              "end": "2026-02-06",
+              "displayStart": "lun 05-01-2026",
+              "displayEnd": "vie 06-02-2026",
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Receso de Invierno Institucional",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-07-23",
+              "end": "2026-08-09",
+              "displayStart": "jue 23-07-2026",
+              "displayEnd": "dom 09-08-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Cierre Académico y Término del Semestre",
+            "tav": {
+              "start": "2026-02-09",
+              "end": null,
+              "displayStart": "lun 09-02-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem1": {
+              "start": "2026-07-22",
+              "end": null,
+              "displayStart": "mié 22-07-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": "2026-12-23",
+              "end": null,
+              "displayStart": "mié 23-12-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "inscripcion-asignaturas",
+        "title": "Inscripción de Asignaturas",
+        "items": [
+          {
+            "description": "Período Ordinario de Inscripción de Asignaturas",
+            "tav": {
+              "start": "2025-12-29",
+              "end": "2025-12-30",
+              "displayStart": "lun 29-12-2025",
+              "displayEnd": "mar 30-12-2025",
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-01-13",
+              "end": "2026-01-15",
+              "displayStart": "mar 13-01-2026",
+              "displayEnd": "jue 15-01-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-27",
+              "end": "2026-07-30",
+              "displayStart": "lun 27-07-2026",
+              "displayEnd": "jue 30-07-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Modificación de Carga Académica Online (Estudiantes)",
+            "tav": {
+              "start": "2025-12-31",
+              "end": "2026-01-04",
+              "displayStart": "mié 31-12-2025",
+              "displayEnd": "dom 04-01-2026",
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-01-16",
+              "end": "2026-03-07",
+              "displayStart": "vie 16-01-2026",
+              "displayEnd": "sáb 07-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-31",
+              "end": "2026-08-08",
+              "displayStart": "vie 31-07-2026",
+              "displayEnd": "sáb 08-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Modificación de Carga Académica (Asistido)",
+            "tav": {
+              "start": "2025-12-31",
+              "end": "2026-01-07",
+              "displayStart": "mié 31-12-2025",
+              "displayEnd": "mié 07-01-2026",
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-01-16",
+              "end": "2026-03-21",
+              "displayStart": "vie 16-01-2026",
+              "displayEnd": "sáb 21-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-31",
+              "end": "2026-08-22",
+              "displayStart": "vie 31-07-2026",
+              "displayEnd": "sáb 22-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Extraordinario de Inscripción de Asignaturas",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-01-16",
+              "end": "2026-03-31",
+              "displayStart": "vie 16-01-2026",
+              "displayEnd": "mar 31-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-31",
+              "end": "2026-08-31",
+              "displayStart": "vie 31-07-2026",
+              "displayEnd": "lun 31-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Plazo de acreditación estudiante cuidador para prioridad de inscripción",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-18",
+              "end": null,
+              "displayStart": "sáb 18-07-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "examinaciones",
+        "title": "Examinaciones",
+        "items": [
+          {
+            "description": "Período de Diagnóstico de Competencias Básicas, TICs y Test de Competencias Globales",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-03-09",
+              "end": "2026-03-21",
+              "displayStart": "lun 09-03-2026",
+              "displayEnd": "sáb 21-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Extraordinario de Diagnóstico de Competencias Básicas, TICs y Test de Competencias Globales",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-03-31",
+              "end": "2026-04-04",
+              "displayStart": "mar 31-03-2026",
+              "displayEnd": "sáb 04-04-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Encuesta Docente",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-05-28",
+              "end": "2026-06-20",
+              "displayStart": "jue 28-05-2026",
+              "displayEnd": "sáb 20-06-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-10-26",
+              "end": "2026-11-14",
+              "displayStart": "lun 26-10-2026",
+              "displayEnd": "sáb 14-11-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Exámenes",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-07-06",
+              "end": "2026-07-21",
+              "displayStart": "lun 06-07-2026",
+              "displayEnd": "mar 21-07-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-12-07",
+              "end": "2026-12-22",
+              "displayStart": "lun 07-12-2026",
+              "displayEnd": "mar 22-12-2026",
+              "singleDate": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "reglamentarios",
+        "title": "Reglamentarios",
+        "items": [
+          {
+            "description": "Período de Apelación para Estudiantes con Causal de Eliminación",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-12-26",
+              "end": "2026-03-07",
+              "displayStart": "vie 26-12-2025",
+              "displayEnd": "sáb 07-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-24",
+              "end": "2026-08-08",
+              "displayStart": "vie 24-07-2026",
+              "displayEnd": "sáb 08-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período para Suspensión Académica del Semestre",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2025-12-26",
+              "end": "2026-03-23",
+              "displayStart": "vie 26-12-2025",
+              "displayEnd": "lun 23-03-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-24",
+              "end": "2026-08-24",
+              "displayStart": "vie 24-07-2026",
+              "displayEnd": "lun 24-08-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período para Retiro de Asignaturas",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-03-09",
+              "end": "2026-04-11",
+              "displayStart": "lun 09-03-2026",
+              "displayEnd": "sáb 11-04-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-08-10",
+              "end": "2026-09-12",
+              "displayStart": "lun 10-08-2026",
+              "displayEnd": "sáb 12-09-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período para solicitud de nota pendiente (postergación de calificación)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-06-08",
+              "end": "2026-07-21",
+              "displayStart": "lun 08-06-2026",
+              "displayEnd": "mar 21-07-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-11-09",
+              "end": "2026-12-21",
+              "displayStart": "lun 09-11-2026",
+              "displayEnd": "lun 21-12-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Estado de reprobación por Inasistencia (RI)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-07-04",
+              "end": null,
+              "displayStart": "sáb 04-07-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": "2026-12-05",
+              "end": null,
+              "displayStart": "sáb 05-12-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Período para Suspensión Académica Extraordinaria del Semestre para estudiantes cuidadores",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-07-04",
+              "end": null,
+              "displayStart": "sáb 04-07-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": "2026-12-05",
+              "end": null,
+              "displayStart": "sáb 05-12-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "pastoral",
+        "title": "Pastoral",
+        "items": [
+          {
+            "description": "Misiones Solidarias",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-01-02",
+              "end": "2026-01-09",
+              "displayStart": "vie 02-01-2026",
+              "displayEnd": "vie 09-01-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-07-23",
+              "end": "2026-07-29",
+              "displayStart": "jue 23-07-2026",
+              "displayEnd": "mié 29-07-2026",
+              "singleDate": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "feriados",
+        "title": "Feriados, Vísperas de Feriados e Interferiados",
+        "items": [
+          {
+            "description": "Feriado Año Nuevo",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-01-01",
+              "end": null,
+              "displayStart": "jue 01-01-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Víspera de Feriado Semana Santa - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-04-02",
+              "end": null,
+              "displayStart": "jue 02-04-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Semana Santa (Viernes Santo y Sábado Santo)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-04-03",
+              "end": "2026-04-04",
+              "displayStart": "vie 03-04-2026",
+              "displayEnd": "sáb 04-04-2026",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día del Trabajador",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-05-01",
+              "end": null,
+              "displayStart": "vie 01-05-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día de las Glorias Navales",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-05-21",
+              "end": null,
+              "displayStart": "jue 21-05-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día Nacional de los Pueblos Indígenas",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-06-21",
+              "end": null,
+              "displayStart": "dom 21-06-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado San Pedro y San Pablo",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-06-29",
+              "end": null,
+              "displayStart": "lun 29-06-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día de la Virgen del Carmen",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-07-16",
+              "end": null,
+              "displayStart": "jue 16-07-2026",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día de la Asunción de la Virgen",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-08-15",
+              "end": null,
+              "displayStart": "sáb 15-08-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Víspera de Feriado Fiestas Patrias - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-09-17",
+              "end": null,
+              "displayStart": "jue 17-09-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Fiestas Patrias - Independencia de Chile | Glorias del Ejército",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-09-18",
+              "end": "2026-09-19",
+              "displayStart": "vie 18-09-2026",
+              "displayEnd": "sáb 19-09-2026",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Encuentro de Dos Mundos",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-10-12",
+              "end": null,
+              "displayStart": "lun 12-10-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Día de las Iglesias Evangélicas y Protestantes",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-10-31",
+              "end": null,
+              "displayStart": "sáb 31-10-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Día de Todos los Santos",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-11-01",
+              "end": null,
+              "displayStart": "dom 01-11-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Aniversario Duoc UC - Suspensión de actividades académicas desde las 15:15 hrs.",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-11-11",
+              "end": null,
+              "displayStart": "mié 11-11-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Inmaculada Concepción de la Virgen",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-12-08",
+              "end": null,
+              "displayStart": "mar 08-12-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Víspera de Feriado Navidad - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-12-24",
+              "end": null,
+              "displayStart": "jue 24-12-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Día de Navidad",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-12-25",
+              "end": null,
+              "displayStart": "vie 25-12-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Víspera de Feriado Año Nuevo - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2026-12-31",
+              "end": null,
+              "displayStart": "jue 31-12-2026",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": 2027,
+    "resolution": "Resolución N°17/2026 • Vicerrectoría Académica Duoc UC",
+    "sourceFileName": "calendario-academico-2027.pdf",
+    "tav": {
+      "start": "2027-01-04",
+      "end": "2027-02-05",
+      "close": "2027-02-08"
+    },
+    "winterRecess": {
+      "start": "2027-07-22",
+      "end": "2027-08-08"
+    },
+    "semesters": [
+      {
+        "semester": 1,
+        "code": "2027-1",
+        "label": "1° Semestre 2027",
+        "weekZeroStart": "2027-03-01",
+        "weekZeroEnd": "2027-03-06",
+        "prepStart": "2027-03-01",
+        "prepEnd": "2027-03-06",
+        "classesStart": "2027-03-08",
+        "classesEnd": "2027-07-20",
+        "examsStart": "2027-07-05",
+        "examsEnd": "2027-07-20",
+        "closeDate": "2027-07-21",
+        "withdrawalStart": "2027-03-08",
+        "withdrawalEnd": "2027-04-10",
+        "surveyStart": "2027-05-24",
+        "surveyEnd": "2027-06-12",
+        "riDate": "2027-07-03",
+        "totalWeeks": 18
+      },
+      {
+        "semester": 2,
+        "code": "2027-2",
+        "label": "2° Semestre 2027",
+        "weekZeroStart": null,
+        "weekZeroEnd": null,
+        "prepStart": "2027-08-02",
+        "prepEnd": "2027-08-07",
+        "classesStart": "2027-08-09",
+        "classesEnd": "2027-12-21",
+        "examsStart": "2027-12-06",
+        "examsEnd": "2027-12-21",
+        "closeDate": "2027-12-22",
+        "withdrawalStart": "2027-08-09",
+        "withdrawalEnd": "2027-09-11",
+        "surveyStart": "2027-10-25",
+        "surveyEnd": "2027-11-13",
+        "riDate": "2027-12-04",
+        "totalWeeks": 18
+      }
+    ],
+    "sections": [
+      {
+        "id": "matriculas",
+        "title": "Matrículas",
+        "items": [
+          {
+            "description": "Período Ordinario de Matrícula para Estudiantes de Continuidad",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-12-01",
+              "end": "2027-01-11",
+              "displayStart": "mar 01-12-2026",
+              "displayEnd": "lun 11-01-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-07-01",
+              "end": "2027-07-26",
+              "displayStart": "jue 01-07-2027",
+              "displayEnd": "lun 26-07-2027",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Extraordinario de Matrícula para Estudiantes de Continuidad",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-01-12",
+              "end": "2027-03-31",
+              "displayStart": "mar 12-01-2027",
+              "displayEnd": "mié 31-03-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-07-27",
+              "end": "2027-08-31",
+              "displayStart": "mar 27-07-2027",
+              "displayEnd": "mar 31-08-2027",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período Matrícula Admisión Especial Interna y Movimientos Internos",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2026-12-28",
+              "end": "2027-03-31",
+              "displayStart": "lun 28-12-2026",
+              "displayEnd": "mié 31-03-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-07-26",
+              "end": "2027-08-31",
+              "displayStart": "lun 26-07-2027",
+              "displayEnd": "mar 31-08-2027",
+              "singleDate": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "periodo-academico",
+        "title": "Período Académico",
+        "items": [
+          {
+            "description": "Período Inducción Estudiantes de Inicio (Semana cero)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-03-01",
+              "end": "2027-03-06",
+              "displayStart": "lun 01-03-2027",
+              "displayEnd": "sáb 06-03-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Preparación y Coordinación Académica",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-03-01",
+              "end": "2027-03-06",
+              "displayStart": "lun 01-03-2027",
+              "displayEnd": "sáb 06-03-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-08-02",
+              "end": "2027-08-07",
+              "displayStart": "lun 02-08-2027",
+              "displayEnd": "sáb 07-08-2027",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Clases Temporada Académica Ordinaria",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-03-08",
+              "end": "2027-07-20",
+              "displayStart": "lun 08-03-2027",
+              "displayEnd": "mar 20-07-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-08-09",
+              "end": "2027-12-21",
+              "displayStart": "lun 09-08-2027",
+              "displayEnd": "mar 21-12-2027",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Clases Temporada Académica Extraordinaria de Verano",
+            "tav": {
+              "start": "2027-01-04",
+              "end": "2027-02-05",
+              "displayStart": "lun 04-01-2027",
+              "displayEnd": "vie 05-02-2027",
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Receso de Invierno Institucional",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-07-22",
+              "end": "2027-08-08",
+              "displayStart": "jue 22-07-2027",
+              "displayEnd": "dom 08-08-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Cierre Académico y Término del Semestre",
+            "tav": {
+              "start": "2027-02-08",
+              "end": null,
+              "displayStart": "lun 08-02-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem1": {
+              "start": "2027-07-21",
+              "end": null,
+              "displayStart": "mié 21-07-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": "2027-12-22",
+              "end": null,
+              "displayStart": "mié 22-12-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "examinaciones",
+        "title": "Examinaciones",
+        "items": [
+          {
+            "description": "Encuesta Docente",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-05-24",
+              "end": "2027-06-12",
+              "displayStart": "lun 24-05-2027",
+              "displayEnd": "sáb 12-06-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-10-25",
+              "end": "2027-11-13",
+              "displayStart": "lun 25-10-2027",
+              "displayEnd": "sáb 13-11-2027",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Período de Exámenes",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-07-05",
+              "end": "2027-07-20",
+              "displayStart": "lun 05-07-2027",
+              "displayEnd": "mar 20-07-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-12-06",
+              "end": "2027-12-21",
+              "displayStart": "lun 06-12-2027",
+              "displayEnd": "mar 21-12-2027",
+              "singleDate": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "reglamentarios",
+        "title": "Reglamentarios",
+        "items": [
+          {
+            "description": "Período para Retiro de Asignaturas",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-03-08",
+              "end": "2027-04-10",
+              "displayStart": "lun 08-03-2027",
+              "displayEnd": "sáb 10-04-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-08-09",
+              "end": "2027-09-11",
+              "displayStart": "lun 09-08-2027",
+              "displayEnd": "sáb 11-09-2027",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Estado de reprobación por Inasistencia (RI)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-07-03",
+              "end": null,
+              "displayStart": "sáb 03-07-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": "2027-12-04",
+              "end": null,
+              "displayStart": "sáb 04-12-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          }
+        ]
+      },
+      {
+        "id": "feriados",
+        "title": "Feriados, Vísperas de Feriados e Interferiados",
+        "items": [
+          {
+            "description": "Feriado Año Nuevo",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-01-01",
+              "end": null,
+              "displayStart": "vie 01-01-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Víspera de Feriado Semana Santa - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-03-25",
+              "end": null,
+              "displayStart": "jue 25-03-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Semana Santa (Viernes Santo y Sábado Santo)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-03-26",
+              "end": "2027-03-27",
+              "displayStart": "vie 26-03-2027",
+              "displayEnd": "sáb 27-03-2027",
+              "singleDate": false
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día del Trabajador",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-05-01",
+              "end": null,
+              "displayStart": "sáb 01-05-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día de las Glorias Navales",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-05-21",
+              "end": null,
+              "displayStart": "vie 21-05-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día Nacional de los Pueblos Indígenas",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-06-21",
+              "end": null,
+              "displayStart": "lun 21-06-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado San Pedro y San Pablo",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-06-28",
+              "end": null,
+              "displayStart": "lun 28-06-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día de la Virgen del Carmen",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": "2027-07-16",
+              "end": null,
+              "displayStart": "vie 16-07-2027",
+              "displayEnd": null,
+              "singleDate": true
+            },
+            "sem2": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Día de la Asunción de la Virgen",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-08-15",
+              "end": null,
+              "displayStart": "dom 15-08-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Víspera de Feriado Fiestas Patrias - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-09-17",
+              "end": null,
+              "displayStart": "vie 17-09-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Fiestas Patrias - Independencia de Chile | Glorias del Ejército",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-09-18",
+              "end": "2027-09-19",
+              "displayStart": "sáb 18-09-2027",
+              "displayEnd": "dom 19-09-2027",
+              "singleDate": false
+            }
+          },
+          {
+            "description": "Feriado Encuentro de Dos Mundos",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-10-11",
+              "end": null,
+              "displayStart": "lun 11-10-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Día de las Iglesias Evangélicas y Protestantes",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-10-31",
+              "end": null,
+              "displayStart": "dom 31-10-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Día de Todos los Santos",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-11-01",
+              "end": null,
+              "displayStart": "lun 01-11-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Aniversario Duoc UC - Suspensión de actividades académicas desde las 15:15 hrs.",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-11-11",
+              "end": null,
+              "displayStart": "jue 11-11-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Inmaculada Concepción de la Virgen",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-12-08",
+              "end": null,
+              "displayStart": "mié 08-12-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Víspera de Feriado Navidad - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-12-24",
+              "end": null,
+              "displayStart": "vie 24-12-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Feriado Día de Navidad",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-12-25",
+              "end": null,
+              "displayStart": "sáb 25-12-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          },
+          {
+            "description": "Víspera de Feriado Año Nuevo - Media Jornada Académica (13:00 hrs.)",
+            "tav": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem1": {
+              "start": null,
+              "end": null,
+              "displayStart": null,
+              "displayEnd": null,
+              "singleDate": false
+            },
+            "sem2": {
+              "start": "2027-12-31",
+              "end": null,
+              "displayStart": "vie 31-12-2027",
+              "displayEnd": null,
+              "singleDate": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

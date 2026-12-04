@@ -1,0 +1,31 @@
+{
+  "name": "nexo360-backend",
+  "version": "1.0.0",
+  "description": "Backend API para Nexo360 - Duoc UC PAEDIS con Autenticación Cifrada Nativa y Cumplimiento Ley N° 21.719",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/qa.audit.test.js tests/excelParser.test.js tests/courses.admin.test.js tests/verifier.comprehensive.test.mjs tests/admin.registry.test.js tests/auth.scraper.ley21719.test.js tests/profileAccessibility.test.js tests/predictiveRisk.test.js tests/academicCalendar.snapshots.test.js tests/routingSecurity.test.js tests/security.hardening.test.js tests/sat.paedis.risk.test.js tests/accountActivation.test.js tests/emailSmtp.test.js tests/helpContent.test.js tests/helpContentIntegrity.test.js tests/helpCenterApiContract.test.js tests/helpContentConsistency.test.js tests/referentialIntegrity.test.js tests/cmsCompleteEditorial.test.js tests/helpCenterEndToEnd.test.js",
+    "test:coverage": "node -e \"require('node:fs').mkdirSync('coverage',{recursive:true})\" && node --test --experimental-test-coverage --test-coverage-exclude=\"tests/**\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info tests/qa.audit.test.js tests/excelParser.test.js tests/courses.admin.test.js tests/verifier.comprehensive.test.mjs tests/admin.registry.test.js tests/auth.scraper.ley21719.test.js tests/profileAccessibility.test.js tests/predictiveRisk.test.js tests/academicCalendar.snapshots.test.js tests/routingSecurity.test.js tests/security.hardening.test.js tests/sat.paedis.risk.test.js tests/accountActivation.test.js tests/emailSmtp.test.js tests/helpContent.test.js tests/helpContentIntegrity.test.js tests/helpCenterApiContract.test.js tests/helpContentConsistency.test.js tests/referentialIntegrity.test.js tests/cmsCompleteEditorial.test.js tests/helpCenterEndToEnd.test.js",
+    "parse:alameda": "node scripts/parseAlamedaMd.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.12.2",
+    "node-xlsx": "^0.25.0",
+    "sanitize-html": "^2.18.2",
+    "uuid": "^11.0.5"
+  },
+  "overrides": {
+    "sift": "^17.1.4",
+    "qs": "^6.17.0",
+    "picomatch": "^4.0.8",
+    "braces": "^3.0.4",
+    "mongodb": "^7.9.1"
+  }
+}

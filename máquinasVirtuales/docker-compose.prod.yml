@@ -1,0 +1,129 @@
+services:
+  # =====================================================================
+  # 1. BASE DE DATOS MONGODB 7 (Autenticada y optimizada para VPS 1GB RAM)
+  # =====================================================================
+  mongodb:
+    image: mongo:7
+    container_name: nexo360-mongodb
+    restart: unless-stopped
+    # Seguridad: Sin puertos expuestos públicamente; accesible solo dentro de la red interna
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: "${MONGO_INITDB_ROOT_USERNAME:?Error: MONGO_INITDB_ROOT_USERNAME es obligatorio}"
+      MONGO_INITDB_ROOT_PASSWORD: "${MONGO_INITDB_ROOT_PASSWORD:?Error: MONGO_INITDB_ROOT_PASSWORD es obligatorio}"
+      MONGO_INITDB_DATABASE: nexo360
+      MONGO_APP_USER: "${MONGO_APP_USER:?Error: MONGO_APP_USER es obligatorio}"
+      MONGO_APP_PASSWORD: "${MONGO_APP_PASSWORD:?Error: MONGO_APP_PASSWORD es obligatorio}"
+    volumes:
+      - nexo360_mongodb_data:/data/db
+      - ./backend/mongo-init.js:/docker-entrypoint-initdb.d/mongo-init.js:ro
+      - "${MONGO_KEYFILE_PATH:-/run/secrets/mongo-keyfile}:/etc/mongo/mongo-keyfile:ro"
+    networks:
+      - nexo360-net
+    # Autenticación obligatoria + keyFile interno rs0 + límite WiredTiger a 256MB
+    command: ["mongod", "--auth", "--keyFile", "/etc/mongo/mongo-keyfile", "--wiredTigerCacheSizeGB", "0.25", "--replSet", "rs0", "--bind_ip_all"]
+    mem_limit: 512m
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          cpus: "0.75"
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "mongosh --quiet -u \"$$MONGO_INITDB_ROOT_USERNAME\" -p \"$$MONGO_INITDB_ROOT_PASSWORD\" --authenticationDatabase admin --eval \"let st; try { st = rs.status(); } catch (e) { if (e.code === 94 || e.codeName === 'NotYetInitialized') { rs.initiate({ _id: 'rs0', members: [{ _id: 0, host: 'mongodb:27017' }] }); } quit(1); } if (!st || !st.ok || !db.hello().isWritablePrimary) { quit(1); }\"",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  # =====================================================================
+  # 2. BACKEND API DE PRODUCCIÓN (Node.js 22 + Express + Mongoose 9)
+  # =====================================================================
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: nexo360-backend
+    restart: unless-stopped
+    # Seguridad: Puerto 5000 privado; tráfico canalizado exclusivamente a través del proxy Nginx
+    environment:
+      - NODE_ENV=production
+      - PORT=5000
+      - "MONGODB_URI=mongodb://${MONGO_APP_USER:?Error: MONGO_APP_USER es obligatorio}:${MONGO_APP_PASSWORD:?Error: MONGO_APP_PASSWORD es obligatorio}@mongodb:27017/nexo360?authSource=nexo360&replicaSet=rs0"
+      - "JWT_SECRET=${JWT_SECRET:?Error: JWT_SECRET es obligatorio en producción}"
+      - "FRONTEND_URL=${FRONTEND_URL:?Error: FRONTEND_URL es obligatorio en producción}"
+      - "APP_PUBLIC_URL=${APP_PUBLIC_URL:-${FRONTEND_URL}}"
+      - CORS_ORIGINS=${CORS_ORIGINS:-}
+      - ENABLE_DEMO_ACCOUNTS=false
+      - ALLOW_IN_MEMORY_FALLBACK=false
+      - AZURE_ENTRA_TENANT_ID=${AZURE_ENTRA_TENANT_ID:-}
+      - AZURE_ENTRA_CLIENT_ID=${AZURE_ENTRA_CLIENT_ID:-}
+      - AZURE_ENTRA_CLIENT_SECRET=${AZURE_ENTRA_CLIENT_SECRET:-}
+      - AZURE_ENTRA_REDIRECT_URI=${AZURE_ENTRA_REDIRECT_URI:-}
+      - SICOL_API_URL=${SICOL_API_URL:-}
+      - SICOL_API_KEY=${SICOL_API_KEY:-}
+      - SICOL_CLIENT_ID=${SICOL_CLIENT_ID:-}
+      - LIBCAL_BASE_URL=${LIBCAL_BASE_URL:-}
+      - LIBCAL_CLIENT_ID=${LIBCAL_CLIENT_ID:-}
+      - LIBCAL_CLIENT_SECRET=${LIBCAL_CLIENT_SECRET:-}
+      - SMTP_HOST=${SMTP_HOST:-}
+      - SMTP_PORT=${SMTP_PORT:-587}
+      - SMTP_SECURE=${SMTP_SECURE:-false}
+      - SMTP_USER=${SMTP_USER:-}
+      - SMTP_PASS=${SMTP_PASS:-}
+      - SMTP_FROM=${SMTP_FROM:-}
+      - MAIL_FROM=${MAIL_FROM:-}
+    mem_limit: 384m
+    deploy:
+      resources:
+        limits:
+          memory: 384M
+          cpus: "0.75"
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1:5000/api/health/ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - nexo360-net
+
+  # =====================================================================
+  # 3. FRONTEND DE PRODUCCIÓN (Nginx Alpine + SPA React + Reverse Proxy)
+  # =====================================================================
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.prod
+    container_name: nexo360-frontend
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-80}:8080"
+    mem_limit: 128m
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+          cpus: "0.50"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - nexo360-net
+
+# =====================================================================
+# VOLÚMENES PERSISTENTES Y RED PRIVADA
+# =====================================================================
+volumes:
+  nexo360_mongodb_data:
+    name: nexo360_mongodb_data
+
+networks:
+  nexo360-net:
+    name: nexo360-net
+    driver: bridge

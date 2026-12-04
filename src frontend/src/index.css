@@ -1,0 +1,2277 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   ESTILOS GLOBALES, ANIMACIONES Y ACCESIBILIDAD VISUAL (NEXO360)
+   ========================================================================== */
+
+/* CSS Custom Properties — Design Tokens Duoc UC (single source of truth) */
+:root {
+  /* Brand institucional (Duoc UC Sede Alameda) */
+  --brand-navy: #002B49;
+  --brand-navy-dark: #001D33;
+  --brand-navy-light: #073B5E;
+  --brand-gold: #FFB81C;
+  --brand-gold-dark: #E6A500;
+  --brand-gold-light: #FFF3C7;
+
+  /* Superficies azules limpias y acentos glassmorphism sobrios */
+  --nexo-blue-canvas: #F3F7FC;
+  --nexo-blue-tint: #EDF4FB;
+  --nexo-blue-border: #D5E2EE;
+  --nexo-blue-border-strong: #BFD3E6;
+  --nexo-glass-bar-bg: rgba(245, 249, 255, 0.84);
+  --nexo-glass-panel-bg: rgba(255, 255, 255, 0.92);
+  --nexo-glass-modal-bg: rgba(255, 255, 255, 0.97);
+  --nexo-glass-sidebar-bg: rgba(248, 251, 255, 0.90);
+
+  /* Neutral scale (baja sobrecarga sensorial) — refined for cleaner surfaces */
+  --neutral-0: #FFFFFF;
+  --neutral-25: #FCFCFD;
+  --neutral-50: #F8FAFC;
+  --neutral-100: #F1F5F9;
+  --neutral-200: #E2E8F0;
+  --neutral-300: #CBD5E1;
+  --neutral-400: #94A3B8;
+  --neutral-500: #64748B;
+  --neutral-600: #475569;
+  --neutral-700: #334155;
+  --neutral-800: #1E293B;
+  --neutral-900: #0F172A;
+  --neutral-950: #030509;
+
+  /* Semantic (WCAG 2.2 AA) */
+  --semantic-success-50: #ECFDF5;
+  --semantic-success-100: #D1FAE5;
+  --semantic-success-500: #10B981;
+  --semantic-success-600: #059669;
+  --semantic-success-900: #064E3B;
+  --semantic-warning-50: #FFFCF0;
+  --semantic-warning-100: #FEF3C7;
+  --semantic-warning-500: #F59E0B;
+  --semantic-warning-600: #D97706;
+  --semantic-warning-900: #78350F;
+  --semantic-error-50: #FEF2F2;
+  --semantic-error-100: #FEE2E2;
+  --semantic-error-500: #EF4444;
+  --semantic-error-600: #DC2626;
+  --semantic-error-900: #7F1D1D;
+  --semantic-info-50: #EEF2FF;
+  --semantic-info-100: #E0E7FF;
+  --semantic-info-500: #6366F1;
+  --semantic-info-600: #4F46E5;
+  --semantic-info-900: #312E81;
+
+  /* Alto Contraste WCAG 2.2 AAA */
+  --hc-bg: #070B12;
+  --hc-bg-elevated: #0F172A;
+  --hc-bg-secondary: #1E293B;
+  --hc-fg: #FFFFFF;
+  --hc-fg-muted: #E2E8F0;
+  --hc-primary: #FFB81C;
+  --hc-primary-fg: #05080F;
+  --hc-border: #334155;
+  --hc-border-focus: #FFB81C;
+  --hc-success: #7DD3FC;
+  --hc-warning: #FDE047;
+  --hc-error: #FCA5A5;
+  --hc-focus-ring: #FFB81C;
+
+  /* Border radius — refined scale */
+  --radius-sm: 0.375rem;
+  --radius-default: 0.5rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-full: 9999px;
+
+  /* Sombras — refined for subtle depth */
+  --shadow-xs: 0 1px 2px 0 rgba(15, 23, 42, 0.02);
+  --shadow-sm: 0 1px 3px 0 rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.04);
+  --shadow-default: 0 4px 6px -1px rgba(15, 23, 42, 0.04), 0 2px 4px -2px rgba(15, 23, 42, 0.02);
+  --shadow-md: 0 10px 15px -3px rgba(15, 23, 42, 0.04), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 25px -5px rgba(15, 23, 42, 0.04), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --shadow-xl: 0 25px 50px -12px rgba(15, 23, 42, 0.08);
+
+  /* Transiciones — refined for snappy, contained feel */
+  --transition-fast: 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-default: 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-slow: 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Escala fluida adaptativa (clamp con rem para respetar escalado de accesibilidad) */
+  --nexo-container-max: 1600px;
+  --nexo-container-px: clamp(1rem, 2.5vw, 2.5rem);
+  --nexo-section-py: clamp(2.25rem, 4vw, 3.75rem);
+  --nexo-section-gap: clamp(1.75rem, 3vw, 3rem);
+  --nexo-hero-title: clamp(1.75rem, 2.4vw + 0.9rem, 2.75rem);
+  --nexo-banner-title: clamp(1.5rem, 1.8vw + 0.85rem, 2.25rem);
+  --nexo-section-title: clamp(1.125rem, 0.9vw + 0.85rem, 1.5rem);
+}
+
+/* Alto Contraste — sobreecritura de variables */
+html.high-contrast {
+  --brand-navy: #1E293B;
+  --brand-gold: #FFB81C;
+  --neutral-50: #1E293B;
+  --neutral-100: #1E293B;
+  --neutral-200: #334155;
+  --neutral-900: #FFFFFF;
+  --semantic-success-500: #7DD3FC;
+  --semantic-warning-500: #FDE047;
+  --semantic-error-500: #FCA5A5;
+  --semantic-info-500: #7DD3FC;
+}
+
+/* 1. Indicador de Foco Accesible y Amigable (WCAG 2.2 SC 2.4.13) */
+*:focus-visible {
+  outline: 2px solid #002B49 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 4px rgba(255, 184, 28, 0.55) !important;
+  border-radius: 8px;
+}
+
+/* 1.1 Superficies del Navegador: Selección, Cursor y Scrollbars Institucionales (Impeccable & Taste) */
+::selection {
+  background-color: #002B49;
+  color: #FFB81C;
+}
+
+html.high-contrast ::selection {
+  background-color: #FFB81C;
+  color: #002B49;
+}
+
+input, textarea {
+  caret-color: #002B49;
+}
+
+html.high-contrast input,
+html.high-contrast textarea {
+  caret-color: #FFB81C;
+}
+
+/* Barra de desplazamiento ergonómica institucional (Duoc UC) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #C2D4E6 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #C2D4E6;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #92AEC9;
+}
+
+html.high-contrast * {
+  scrollbar-color: #475569 transparent;
+}
+
+html.high-contrast *::-webkit-scrollbar-thumb {
+  background-color: #475569;
+}
+
+.nexo-modal-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #94B3D1 transparent;
+  overscroll-behavior: contain;
+}
+
+.nexo-modal-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.nexo-modal-scroll::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 9999px;
+}
+
+.nexo-modal-scroll::-webkit-scrollbar-thumb {
+  background-color: #94B3D1;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background-clip: content-box;
+}
+
+.nexo-modal-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #5E88B2;
+}
+
+html.high-contrast .nexo-modal-scroll {
+  scrollbar-color: #CBD5E1 #1E293B;
+}
+
+html.high-contrast .nexo-modal-scroll::-webkit-scrollbar-track {
+  background: #1E293B;
+}
+
+html.high-contrast .nexo-modal-scroll::-webkit-scrollbar-thumb {
+  background-color: #CBD5E1;
+  border-color: #1E293B;
+}
+
+html.high-contrast .nexo-modal-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #FFB81C;
+}
+
+/* 2. Reglas de Presentación Visual Ergonómica (Baja sobrecarga sensorial) */
+html,
+body,
+#root {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body {
+  background-color: #F3F7FC;
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.nexo-fluid-container {
+  width: 100%;
+  max-width: var(--nexo-container-max);
+  margin-inline: auto;
+}
+
+.nexo-fluid-px {
+  padding-inline: var(--nexo-container-px);
+}
+
+.nexo-fluid-section-py {
+  padding-block: var(--nexo-section-py);
+}
+
+.nexo-fluid-hero-title {
+  font-size: var(--nexo-hero-title);
+}
+
+.nexo-fluid-banner-title {
+  font-size: var(--nexo-banner-title);
+}
+
+.nexo-fluid-section-title {
+  font-size: var(--nexo-section-title);
+}
+
+@media (max-width: 639px) {
+  :root {
+    --nexo-container-px: 1rem;
+    --nexo-section-py: 1.75rem;
+    --nexo-section-gap: 1.25rem;
+  }
+}
+
+/* Desactivar botón nativo de cancelar y limpiar en inputs de búsqueda (Edge, Chrome, Safari) para evitar dobles 'X' */
+input::-ms-clear,
+input::-ms-reveal {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration,
+input::-webkit-search-cancel-button,
+input::-webkit-search-decoration {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Transición global coordinada y fluida para cambio de tema claro / oscuro (60/120 FPS) */
+html:not(.reduced-motion) body,
+html:not(.reduced-motion) #root,
+html:not(.reduced-motion) main,
+html:not(.reduced-motion) header,
+html:not(.reduced-motion) .bg-white,
+html:not(.reduced-motion) .uiverse-bento-card,
+html:not(.reduced-motion) .a11y-fab-btn {
+  transition: background-color 0.26s cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 0.26s cubic-bezier(0.2, 0.8, 0.2, 1),
+    color 0.26s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.26s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* ==========================================================================
+   TRANSICIÓN CORTINA (CURTAIN WIPE REVEAL) AL CAMBIAR DE TEMA (CLARO <-> OSCURO)
+   ========================================================================== */
+::view-transition-old(root) {
+  animation: curtainFadeOut 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  animation: curtainWipeReveal 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+  z-index: 9998;
+}
+
+@keyframes curtainWipeReveal {
+  0% {
+    clip-path: inset(0 0 100% 0);
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes curtainFadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.92;
+  }
+}
+
+html.reduced-motion ::view-transition-old(root),
+html.reduced-motion ::view-transition-new(root),
+html.reduced-motion ::view-transition-group(root) {
+  animation: none !important;
+}
+
+/* Haz dorado y cortina fallback */
+@keyframes curtainBeamSweep {
+  0% {
+    top: 0%;
+    opacity: 0.9;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.animate-curtain-beam {
+  animation: curtainBeamSweep 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+html.reduced-motion .animate-curtain-beam,
+html.reduced-motion .theme-curtain-overlay {
+  display: none !important;
+  animation: none !important;
+}
+
+p, li {
+  line-height: 1.65;
+  text-align: left;
+}
+
+/* 3. Escalabilidad de Tipografía Accesible */
+html {
+  font-family: 'Atkinson Hyperlegible', 'Open Sans', system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+html.font-size-normal {
+  font-size: 16px;
+}
+
+html.font-size-large {
+  font-size: 18.5px;
+}
+
+html.font-size-xlarge {
+  font-size: 21.5px;
+}
+
+/* 4. Tipografía amigable para Dislexia - @font-face con @fontsource/opendyslexic verificado */
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-400-normal.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-400-normal.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-700-normal.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-700-normal.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-400-italic.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-400-italic.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-700-italic.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.3.0/files/opendyslexic-latin-700-italic.woff') format('woff');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+html.font-dyslexic,
+html.font-dyslexic body,
+html.font-dyslexic * {
+  font-family: 'OpenDyslexic', 'Comic Sans MS', cursive, sans-serif !important;
+  letter-spacing: 0.04em !important;
+  word-spacing: 0.1em !important;
+  line-height: 1.7 !important;
+}
+
+/* ==========================================================================
+   5. MODO DE ALTO CONTRASTE / OSCURO PULIDO Y ARMÓNICO
+   ========================================================================== */
+html.high-contrast,
+html.high-contrast body,
+html.high-contrast #root,
+html.high-contrast main,
+html.high-contrast .nexo-clean-blue-canvas,
+html.high-contrast .nexo-sim-shell,
+html.high-contrast .bg-\[\#F6F8FA\],
+html.high-contrast .bg-\[\#F7F8FA\],
+html.high-contrast .bg-\[\#F7F8FA\]\/85,
+html.high-contrast .bg-\[\#F3F7FC\],
+html.high-contrast .bg-\[\#EEF2F6\] {
+  background-color: #070B12 !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+}
+
+html.high-contrast *:focus-visible {
+  outline: 3px solid #FFB81C !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.9) !important;
+}
+
+/* Superficies principales (Tarjetas, Barra de navegación, Modales, Panel flotante, Glassmorphism sólido en HC) */
+html.high-contrast .bg-white,
+html.high-contrast .bg-white\/95,
+html.high-contrast .bg-white\/90,
+html.high-contrast .bg-white\/85,
+html.high-contrast .bg-white\/80,
+html.high-contrast .nexo-glass-bar,
+html.high-contrast .nexo-glass-panel,
+html.high-contrast .nexo-glass-sidebar,
+html.high-contrast .nexo-glass-modal,
+html.high-contrast .nexo-glass-header,
+html.high-contrast .nexo-glass-footer {
+  background-color: #0F172A !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: #FFFFFF !important;
+  border-color: #334155 !important;
+}
+
+html.high-contrast .nexo-glass-backdrop {
+  background-color: rgba(3, 5, 9, 0.85) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html.high-contrast .nexo-glass-on-dark {
+  background-color: #1E293B !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  color: #FFFFFF !important;
+  border-color: #64748B !important;
+}
+
+/* Superficies secundarias, píldoras inactivas y contenedores internos (slate legacy + neutral + clean blue tokens) */
+html.high-contrast .bg-\[\#F1F5F9\],
+html.high-contrast .bg-\[\#F7F8FA\]\/60,
+html.high-contrast .bg-\[\#F6FAFE\],
+html.high-contrast .bg-\[\#F4F8FC\],
+html.high-contrast .bg-\[\#F2F7FC\],
+html.high-contrast .bg-\[\#F1F7FD\],
+html.high-contrast .bg-\[\#EDF4FB\],
+html.high-contrast .bg-\[\#EAF2FA\],
+html.high-contrast .bg-\[\#E8F2FC\],
+html.high-contrast .bg-slate-50,
+html.high-contrast .bg-slate-50\/50,
+html.high-contrast .bg-slate-50\/70,
+html.high-contrast .bg-slate-50\/80,
+html.high-contrast .bg-slate-50\/90,
+html.high-contrast .bg-slate-100,
+html.high-contrast .bg-slate-100\/70,
+html.high-contrast .bg-slate-100\/80,
+html.high-contrast .bg-slate-100\/90,
+html.high-contrast .bg-slate-200,
+html.high-contrast .bg-neutral-0,
+html.high-contrast .bg-neutral-50,
+html.high-contrast .bg-neutral-50\/50,
+html.high-contrast .bg-neutral-50\/70,
+html.high-contrast .bg-neutral-50\/80,
+html.high-contrast .bg-neutral-100,
+html.high-contrast .bg-neutral-100\/70,
+html.high-contrast .bg-neutral-100\/80,
+html.high-contrast .bg-neutral-100\/90,
+html.high-contrast .bg-neutral-200 {
+  background-color: #1E293B !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border-color: #475569 !important;
+}
+
+/* Texto jerárquico en Alto Contraste (slate legacy + neutral tokens) */
+html.high-contrast .text-slate-950,
+html.high-contrast .text-slate-900,
+html.high-contrast .text-slate-800,
+html.high-contrast .text-slate-700,
+html.high-contrast .text-neutral-900,
+html.high-contrast .text-neutral-800,
+html.high-contrast .text-neutral-700,
+html.high-contrast .text-neutral-600,
+html.high-contrast .text-neutral-500,
+html.high-contrast .text-neutral-400,
+html.high-contrast .text-neutral-300 {
+  color: #FFFFFF !important;
+}
+
+html.high-contrast .text-slate-500,
+html.high-contrast .text-slate-400,
+html.high-contrast .text-neutral-500,
+html.high-contrast .text-neutral-400,
+html.high-contrast .text-neutral-300 {
+  color: #E2E8F0 !important;
+}
+
+/* Bordes y divisores en Alto Contraste (slate legacy + neutral tokens) */
+html.high-contrast .border-slate-100,
+html.high-contrast .border-slate-200,
+html.high-contrast .border-slate-200\/80,
+html.high-contrast .border-slate-200\/90,
+html.high-contrast .border-slate-300,
+html.high-contrast .border-slate-300\/90,
+html.high-contrast .border-neutral-100,
+html.high-contrast .border-neutral-200,
+html.high-contrast .border-neutral-200\/80,
+html.high-contrast .border-neutral-200\/90,
+html.high-contrast .border-neutral-300,
+html.high-contrast .border-\[\#D5E2EE\],
+html.high-contrast .border-\[\#CBE0F2\],
+html.high-contrast .border-\[\#BFD3E6\],
+html.high-contrast .border-\[\#C9DAEC\],
+html.high-contrast .border-\[\#CBDCEB\],
+html.high-contrast .border-\[\#DCE8F4\],
+html.high-contrast .divide-slate-100 > :not([hidden]) ~ :not([hidden]),
+html.high-contrast .divide-slate-200 > :not([hidden]) ~ :not([hidden]),
+html.high-contrast .divide-slate-200\/60 > :not([hidden]) ~ :not([hidden]),
+html.high-contrast .divide-slate-200\/80 > :not([hidden]) ~ :not([hidden]),
+html.high-contrast hr {
+  border-color: #334155 !important;
+}
+
+/* Colores de marca en Alto Contraste */
+html.high-contrast .bg-brand-navy,
+html.high-contrast .bg-brand-navyDark,
+html.high-contrast a.bg-brand-navy,
+html.high-contrast .hover\:bg-brand-navy:hover {
+  background-color: #1E293B !important;
+  color: #FFB81C !important;
+  border-color: #FFB81C !important;
+  font-weight: 700 !important;
+}
+
+html.high-contrast .text-brand-navy {
+  color: #FFB81C !important;
+}
+
+html.high-contrast .border-brand-navy {
+  border-color: #FFB81C !important;
+}
+
+html.high-contrast .bg-brand-gold {
+  background-color: #FFB81C !important;
+  color: #05080F !important;
+  border-color: #FFB81C !important;
+  font-weight: 700 !important;
+}
+
+html.high-contrast .border-brand-gold {
+  border-color: #FFB81C !important;
+}
+
+html.high-contrast .text-brand-gold {
+  color: #FFB81C !important;
+}
+
+/* Estados hover de filas, pestañas inactivas y botones secundarios */
+html.high-contrast .hover\:bg-white:hover,
+html.high-contrast .hover\:bg-white\/70:hover,
+html.high-contrast .hover\:bg-white\/80:hover,
+html.high-contrast .hover\:bg-white\/90:hover,
+html.high-contrast .hover\:bg-neutral-50:hover,
+html.high-contrast .hover\:bg-neutral-100:hover,
+html.high-contrast .hover\:bg-neutral-200:hover,
+html.high-contrast .hover\:bg-slate-50:hover,
+html.high-contrast .hover\:bg-slate-50\/50:hover,
+html.high-contrast .hover\:bg-slate-50\/60:hover,
+html.high-contrast .hover\:bg-slate-50\/90:hover,
+html.high-contrast .hover\:bg-slate-100:hover,
+html.high-contrast .hover\:bg-slate-100\/80:hover,
+html.high-contrast .hover\:bg-slate-200\/80:hover,
+html.high-contrast .hover\:bg-\[\#EDF4FB\]:hover,
+html.high-contrast .hover\:bg-\[\#F1F7FD\]:hover,
+html.high-contrast .hover\:bg-\[\#EAF2FA\]:hover,
+html.high-contrast .hover\:bg-amber-100\/80:hover,
+html.high-contrast .hover\:bg-amber-100\/90:hover {
+  background-color: #334155 !important;
+  color: #FFB81C !important;
+  border-color: #FFB81C !important;
+}
+
+html.high-contrast nav button:not([aria-current="page"]):hover span,
+html.high-contrast nav button:not([aria-current="page"]):hover svg {
+  color: #FFB81C !important;
+}
+
+/* Etiquetas de estado — SEMÁNTICA PRESERVADA en Alto Contraste (WCAG 1.4.1) */
+/* Éxito (Verde) -> Cian alto contraste + borde sólido + check */
+html.high-contrast .bg-emerald-50,
+html.high-contrast .bg-emerald-50\/80,
+html.high-contrast .bg-emerald-100,
+html.high-contrast [class*="bg-emerald-"]:where(:not([class*="hover:bg-emerald-"]):not([class*="bg-emerald-500"]):not([class*="bg-emerald-600"]):not([class*="bg-emerald-700"]):not([class*="bg-emerald-800"]):not([class*="bg-emerald-900"])) {
+  background-color: #05080F !important;
+  color: #7DD3FC !important;
+  border: 2px solid #7DD3FC !important;
+}
+
+/* Info (Azul/Celeste/Índigo) -> Azul alto contraste + borde sólido + icono info */
+html.high-contrast .bg-sky-50,
+html.high-contrast .bg-sky-50\/70,
+html.high-contrast .bg-sky-50\/80,
+html.high-contrast .bg-blue-50,
+html.high-contrast .bg-blue-50\/90,
+html.high-contrast .bg-blue-100,
+html.high-contrast .bg-indigo-50,
+html.high-contrast .bg-indigo-100,
+html.high-contrast [class*="bg-sky-"]:where(:not([class*="hover:bg-sky-"]):not([class*="bg-sky-500"]):not([class*="bg-sky-600"]):not([class*="bg-sky-700"]):not([class*="bg-sky-800"]):not([class*="bg-sky-900"])),
+html.high-contrast [class*="bg-blue-"]:where(:not([class*="hover:bg-blue-"]):not([class*="dark:bg-blue-"]):not([class*="bg-blue-500"]):not([class*="bg-blue-600"]):not([class*="bg-blue-700"]):not([class*="bg-blue-800"]):not([class*="bg-blue-900"])),
+html.high-contrast [class*="bg-indigo-"]:where(:not([class*="hover:bg-indigo-"]):not([class*="bg-indigo-500"]):not([class*="bg-indigo-600"]):not([class*="bg-indigo-700"]):not([class*="bg-indigo-800"]):not([class*="bg-indigo-900"])) {
+  background-color: #05080F !important;
+  color: #7DD3FC !important;
+  border: 2px solid #7DD3FC !important;
+}
+
+/* Advertencia (Ámbar/Amarillo) -> Amarillo alto contraste + borde sólido + icono alerta */
+html.high-contrast .bg-amber-50,
+html.high-contrast .bg-amber-50\/70,
+html.high-contrast .bg-amber-100,
+html.high-contrast [class*="bg-amber-"]:where(:not([class*="hover:bg-amber-"]):not([class*="bg-amber-400"]):not([class*="bg-amber-500"]):not([class*="bg-amber-600"]):not([class*="bg-amber-700"]):not([class*="bg-amber-800"]):not([class*="bg-amber-900"])) {
+  background-color: #05080F !important;
+  color: #FDE047 !important;
+  border: 2px solid #FDE047 !important;
+}
+
+/* Error/Peligro (Rojo/Rosa) -> Rojo alto contraste + borde sólido + icono error */
+html.high-contrast .bg-red-50:not(.nexo-logout-btn),
+html.high-contrast .bg-red-100:not(.nexo-logout-btn),
+html.high-contrast .bg-rose-50:not(.nexo-logout-btn),
+html.high-contrast .bg-rose-100:not(.nexo-logout-btn),
+html.high-contrast [class*="bg-red-"]:where(:not(.nexo-logout-btn):not([class*="hover:bg-red-"]):not([class*="bg-red-500"]):not([class*="bg-red-600"]):not([class*="bg-red-700"]):not([class*="bg-red-800"]):not([class*="bg-red-900"])),
+html.high-contrast [class*="bg-rose-"]:where(:not(.nexo-logout-btn):not([class*="hover:bg-rose-"]):not([class*="bg-rose-500"]):not([class*="bg-rose-600"]):not([class*="bg-rose-700"]):not([class*="bg-rose-800"]):not([class*="bg-rose-900"])) {
+  background-color: #05080F !important;
+  color: #FCA5A5 !important;
+  border: 2px solid #FCA5A5 !important;
+}
+
+/* PAEDIS/Justificado (Púrpura) -> Magenta alto contraste + borde sólido + icono candado */
+html.high-contrast .bg-purple-50,
+html.high-contrast .bg-purple-50\/50,
+html.high-contrast .bg-purple-100,
+html.high-contrast [class*="bg-purple-"]:where(:not([class*="hover:bg-purple-"]):not([class*="bg-purple-500"]):not([class*="bg-purple-600"]):not([class*="bg-purple-700"]):not([class*="bg-purple-800"]):not([class*="bg-purple-900"])) {
+  background-color: #05080F !important;
+  color: #F472B6 !important;
+  border: 2px solid #F472B6 !important;
+}
+
+/* Estados deshabilitados - siempre distinguibles */
+html.high-contrast :disabled,
+html.high-contrast [aria-disabled="true"],
+html.high-contrast .disabled {
+  opacity: 0.5 !important;
+  filter: grayscale(100%) !important;
+  cursor: not-allowed !important;
+}
+
+/* Contenedores institucionales e íconos con fondo #002B49 / #001B2E / .duoc-banner-metallic */
+html.high-contrast div.bg-\[\#002B49\],
+html.high-contrast header.bg-\[\#002B49\],
+html.high-contrast section.bg-\[\#002B49\],
+html.high-contrast section.bg-\[\#001B2E\],
+html.high-contrast div.bg-\[\#001B2E\],
+html.high-contrast footer.bg-\[\#001B2E\],
+html.high-contrast button.bg-\[\#001B2E\],
+html.high-contrast .duoc-banner-metallic {
+  background-color: #070B12 !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border-color: #FFB81C !important;
+}
+
+html.high-contrast .duoc-banner-metallic .nexo-hero-grid {
+  display: none !important;
+}
+
+html.high-contrast .duoc-banner-metallic .bg-white\/10,
+html.high-contrast .duoc-banner-metallic .bg-white\/15 {
+  background-color: #1E293B !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border-color: #64748B !important;
+}
+
+html.high-contrast .duoc-banner-metallic button.bg-white\/10:hover,
+html.high-contrast .duoc-banner-metallic a.bg-white\/10:hover,
+html.high-contrast .duoc-banner-metallic button.bg-white\/15:hover {
+  background-color: #FFB81C !important;
+  color: #05080F !important;
+  border-color: #FFB81C !important;
+}
+
+html.high-contrast .duoc-banner-metallic button.bg-white\/10:hover *,
+html.high-contrast .duoc-banner-metallic a.bg-white\/10:hover * {
+  color: #05080F !important;
+}
+
+html.high-contrast .nexo-spotlight-beam {
+  background-color: #070B12 !important;
+  border: 2px solid #64748B !important;
+  box-shadow: none !important;
+}
+
+html.high-contrast .nexo-spotlight-beam:focus-within {
+  border-color: #FFB81C !important;
+}
+
+html.high-contrast .nexo-spotlight-beam input {
+  border: 0 !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+html.high-contrast .bg-\[\#001B2E\] svg,
+html.high-contrast .bg-\[\#001B2E\] .text-\[\#FFB800\],
+html.high-contrast .text-\[\#FFB800\],
+html.high-contrast .nexo-category-icon,
+html.high-contrast .nexo-category-icon svg {
+  color: #FFB800 !important;
+}
+
+html.high-contrast a:not([class*="bg-"]),
+html.high-contrast .nexo-text-link,
+html.high-contrast .nexo-text-link-on-dark {
+  color: #FFB800 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+}
+
+html.high-contrast .text-\[\#001B2E\] {
+  color: #FFFFFF !important;
+}
+
+.nexo-search-input,
+.nexo-search-input:focus,
+.nexo-search-input:focus-visible,
+html.high-contrast .nexo-search-input,
+html.high-contrast .nexo-search-input:focus,
+html.high-contrast .nexo-search-input:focus-visible {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+
+/* Campos de búsqueda y formularios en Alto Contraste (excluyendo el checkbox oculto de theme-switch y .nexo-search-input) */
+html.high-contrast input:not(.theme-switch__checkbox):not(.sr-only):not(.nexo-search-input),
+html.high-contrast select,
+html.high-contrast textarea {
+  background-color: #070B12 !important;
+  color: #FFFFFF !important;
+  border: 2px solid #64748B !important;
+}
+
+html.high-contrast input:not(.theme-switch__checkbox):not(.sr-only)::placeholder,
+html.high-contrast textarea::placeholder {
+  color: #CBD5E1 !important;
+  opacity: 1 !important;
+}
+
+html.high-contrast input:not(.theme-switch__checkbox):not(.sr-only):not(.nexo-search-input):focus,
+html.high-contrast select:focus,
+html.high-contrast textarea:focus {
+  background-color: #05080F !important;
+  border-color: #FFB81C !important;
+}
+
+/* Jerarquía de textos legible en Alto Contraste */
+html.high-contrast h1,
+html.high-contrast h2,
+html.high-contrast h3,
+html.high-contrast h4,
+html.high-contrast h5,
+html.high-contrast h6,
+html.high-contrast .text-slate-950,
+html.high-contrast .text-slate-900,
+html.high-contrast .text-slate-800 {
+  color: #FFFFFF !important;
+}
+
+html.high-contrast .text-slate-700,
+html.high-contrast .text-slate-600,
+html.high-contrast .text-slate-500,
+html.high-contrast .text-slate-400 {
+  color: #E2E8F0 !important;
+}
+
+html.high-contrast .text-\[\#002B49\],
+html.high-contrast .text-amber-600,
+html.high-contrast .text-amber-700,
+html.high-contrast .text-amber-800,
+html.high-contrast .text-amber-800\/80,
+html.high-contrast .text-amber-900,
+html.high-contrast .text-amber-950,
+html.high-contrast .text-emerald-600,
+html.high-contrast .text-emerald-700,
+html.high-contrast .text-emerald-800,
+html.high-contrast .text-emerald-950,
+html.high-contrast .text-sky-800,
+html.high-contrast .text-blue-700,
+html.high-contrast .text-indigo-700,
+html.high-contrast .text-indigo-950 {
+  color: #FFB81C !important;
+}
+
+html.high-contrast .text-blue-800,
+html.high-contrast .text-blue-900,
+html.high-contrast .text-blue-950,
+html.high-contrast .text-sky-900,
+html.high-contrast .text-indigo-800,
+html.high-contrast .text-indigo-900 {
+  color: #7DD3FC !important;
+}
+
+html.high-contrast .bg-\[\#FFB81C\]:not(.a11y-toggle-tile),
+html.high-contrast .bg-\[\#FFB800\]:not(.a11y-toggle-tile),
+html.high-contrast .hover\:bg-\[\#FFB800\]:hover,
+html.high-contrast .bg-amber-400,
+html.high-contrast .bg-amber-500,
+html.high-contrast .bg-brand-gold,
+html.high-contrast .bg-\[\#FFB81C\]:not(.a11y-toggle-tile) *,
+html.high-contrast .bg-\[\#FFB800\]:not(.a11y-toggle-tile) *,
+html.high-contrast .bg-amber-400 *,
+html.high-contrast .bg-amber-500 *,
+html.high-contrast .bg-brand-gold *,
+html.high-contrast .bg-\[\#FFB81C\]:not(.a11y-toggle-tile) .text-slate-950,
+html.high-contrast .bg-\[\#FFB81C\]:not(.a11y-toggle-tile) .text-neutral-950,
+html.high-contrast .bg-\[\#FFB800\]:not(.a11y-toggle-tile) .text-\[\#001B2E\],
+html.high-contrast .bg-amber-400 .text-slate-950,
+html.high-contrast .bg-amber-400 .text-neutral-950,
+html.high-contrast .bg-amber-500 .text-slate-950,
+html.high-contrast .bg-amber-500 .text-neutral-950,
+html.high-contrast .bg-brand-gold .text-slate-950,
+html.high-contrast .bg-brand-gold .text-neutral-950,
+html.high-contrast .bg-\[\#FFB81C\]:not(.a11y-toggle-tile) svg,
+html.high-contrast .bg-\[\#FFB800\]:not(.a11y-toggle-tile) svg,
+html.high-contrast .bg-amber-400 svg,
+html.high-contrast .bg-amber-500 svg,
+html.high-contrast .bg-brand-gold svg {
+  color: #05080F !important;
+}
+
+html.high-contrast .nexo-article-prose {
+  color: #E2E8F0 !important;
+}
+
+html.high-contrast .nexo-article-prose strong,
+html.high-contrast .nexo-article-prose h2,
+html.high-contrast .nexo-article-prose h3 {
+  color: #FFFFFF !important;
+}
+
+html.high-contrast .nexo-article-prose p,
+html.high-contrast .nexo-article-prose li,
+html.high-contrast .nexo-article-prose td {
+  color: #E2E8F0 !important;
+}
+
+html.high-contrast .nexo-article-prose a {
+  color: #FFB800 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 4px !important;
+}
+
+html.high-contrast .nexo-article-prose th {
+  background-color: #1E293B !important;
+  color: #FFFFFF !important;
+  border-color: #475569 !important;
+}
+
+html.high-contrast .text-red-600,
+html.high-contrast .text-red-700,
+html.high-contrast .text-rose-600,
+html.high-contrast .text-rose-700,
+html.high-contrast .text-rose-950 {
+  color: #FCA5A5 !important;
+}
+
+html.high-contrast .text-purple-700,
+html.high-contrast .text-purple-800,
+html.high-contrast .text-purple-900,
+html.high-contrast .text-purple-950 {
+  color: #F472B6 !important;
+}
+
+html.high-contrast .fill-neutral-800 {
+  fill: #FFFFFF !important;
+}
+
+html.high-contrast .fill-neutral-500,
+html.high-contrast .fill-neutral-600 {
+  fill: #E2E8F0 !important;
+}
+
+/* Bordes y divisores claros pero sin saturar */
+html.high-contrast [class*="border-slate-"],
+html.high-contrast hr {
+  border-color: #334155 !important;
+}
+
+/* Botones primarios y pestañas activas: Dorado de alto contraste con texto oscuro */
+html.high-contrast button.bg-\[\#002B49\]:not(.a11y-fab-btn):not(.a11y-option-btn),
+html.high-contrast a.bg-\[\#002B49\],
+html.high-contrast .hover\:bg-\[\#002B49\]:hover {
+  background-color: #FFB81C !important;
+  color: #05080F !important;
+  border-color: #FFB81C !important;
+  font-weight: 700 !important;
+}
+
+html.high-contrast button.bg-\[\#002B49\]:not(.a11y-fab-btn):not(.a11y-option-btn) *,
+html.high-contrast a.bg-\[\#002B49\] *,
+html.high-contrast .hover\:bg-\[\#002B49\]:hover * {
+  color: #05080F !important;
+}
+
+/* Botón Cerrar Sesión en Modo Oscuro / Alto Contraste (Escritorio y Móvil) */
+html.high-contrast #root button.nexo-logout-btn,
+html.high-contrast .nexo-logout-btn.nexo-logout-btn {
+  background-color: #991B1B !important;
+  color: #FFFFFF !important;
+  border: 2px solid #FCA5A5 !important;
+}
+
+html.high-contrast #root button.nexo-logout-btn:hover,
+html.high-contrast .nexo-logout-btn.nexo-logout-btn:hover,
+html.high-contrast #root button.nexo-logout-btn:focus-visible,
+html.high-contrast .nexo-logout-btn.nexo-logout-btn:focus-visible {
+  background-color: #B91C1C !important;
+  color: #FFFFFF !important;
+  border-color: #FECACA !important;
+}
+
+html.high-contrast #root button.nexo-logout-btn *,
+html.high-contrast .nexo-logout-btn.nexo-logout-btn *,
+html.high-contrast #root button.nexo-logout-btn svg,
+html.high-contrast #root button.nexo-logout-btn span {
+  color: #FFFFFF !important;
+}
+
+/* Estilos dedicados para el botón flotante de Ajustes de accesibilidad y sus tiles activos */
+.a11y-fab-btn:focus-visible {
+  border-radius: 9999px 0 0 9999px !important;
+}
+
+html.high-contrast .a11y-fab-btn {
+  background-color: #1E293B !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #FFB81C !important;
+  border-right-width: 0 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.7) !important;
+}
+
+html.high-contrast .a11y-fab-btn:hover {
+  background-color: #273549 !important;
+  color: #FFFFFF !important;
+}
+
+html.high-contrast .a11y-fab-badge {
+  background-color: #FFB81C !important;
+  color: #05080F !important;
+}
+
+/* Tiles activos en amarillo institucional (#FFB81C) con texto e íconos en azul Duoc (#002B49) */
+.a11y-toggle-tile[aria-pressed="true"],
+.a11y-toggle-tile[aria-pressed="true"]:hover,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"],
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"]:hover {
+  background-color: #FFB81C !important;
+  border: 2px solid #002B49 !important;
+  color: #002B49 !important;
+}
+
+.a11y-toggle-tile[aria-pressed="true"] *,
+.a11y-toggle-tile[aria-pressed="true"] svg,
+.a11y-toggle-tile[aria-pressed="true"] path,
+.a11y-toggle-tile[aria-pressed="true"] circle,
+.a11y-toggle-tile[aria-pressed="true"] line,
+.a11y-toggle-tile[aria-pressed="true"] span,
+.a11y-toggle-tile[aria-pressed="true"] div,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] *,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] svg,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] path,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] circle,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] line,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] span,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] div {
+  color: #002B49 !important;
+}
+
+.a11y-toggle-tile[aria-pressed="true"] svg,
+html.high-contrast .a11y-toggle-tile[aria-pressed="true"] svg {
+  stroke: currentColor !important;
+}
+
+html.high-contrast .a11y-option-btn {
+  background-color: #1E293B !important;
+  color: #FFFFFF !important;
+  border-color: #475569 !important;
+}
+
+html.high-contrast .a11y-option-btn[aria-pressed="true"] {
+  background-color: #1E293B !important;
+  border-color: #FFB81C !important;
+}
+
+html.high-contrast .a11y-switch-thumb {
+  background-color: #0F172A !important;
+}
+
+/* Logo oficial institucional en modo Alto Contraste */
+html.high-contrast .nexo-logo-official,
+html.high-contrast img[src*="logo03"] {
+  background-color: #FFFFFF !important;
+  padding: 3px 8px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 0 0 1px #475569 !important;
+}
+
+/* ==========================================================================
+   6. THEME SWITCH SOL / LUNA / NUBES / ESTRELLAS (Optimizado para 60/120 FPS)
+   ========================================================================== */
+.theme-switch {
+  --toggle-size: 15px;
+  /* El tamaño base se escala limpiamente en ems mediante font-size */
+  --container-width: 5.625em;
+  --container-height: 2.5em;
+  --container-radius: 6.25em;
+  --container-light-bg: #3D7EAE;
+  --container-night-bg: #1D1F2C;
+  --circle-container-diameter: 3.375em;
+  --sun-moon-diameter: 2.125em;
+  --sun-bg: #ECCA2F;
+  --moon-bg: #C4C9D1;
+  --spot-color: #959DB1;
+  --circle-container-offset: calc((var(--circle-container-diameter) - var(--container-height)) / 2 * -1);
+  --stars-color: #fff;
+  --clouds-color: #F3FDFF;
+  --back-clouds-color: #AACADF;
+  --transition: 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --circle-transition: 0.26s cubic-bezier(0.2, 0.8, 0.2, 1);
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.theme-switch,
+.theme-switch *,
+.theme-switch *::before,
+.theme-switch *::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-size: var(--toggle-size);
+}
+
+.theme-switch__container {
+  width: var(--container-width);
+  height: var(--container-height);
+  background-color: var(--container-light-bg);
+  border-radius: var(--container-radius);
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0em -0.062em 0.062em rgba(0, 0, 0, 0.25), 0em 0.062em 0.125em rgba(255, 255, 255, 0.94);
+  transition: background-color var(--transition);
+  position: relative;
+  will-change: background-color;
+}
+
+.theme-switch__container::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  box-shadow: 0em 0.05em 0.187em rgba(0, 0, 0, 0.25) inset;
+  border-radius: var(--container-radius);
+  pointer-events: none;
+}
+
+.theme-switch__checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.theme-switch:focus-within .theme-switch__container {
+  outline: 2px solid #002B49;
+  outline-offset: 2px;
+}
+
+html.high-contrast .theme-switch:focus-within .theme-switch__container {
+  outline: 3px solid #FFB81C;
+  outline-offset: 2px;
+}
+
+.theme-switch__circle-container {
+  width: var(--circle-container-diameter);
+  height: var(--circle-container-diameter);
+  background-color: rgba(255, 255, 255, 0.1);
+  position: absolute;
+  left: var(--circle-container-offset);
+  top: var(--circle-container-offset);
+  border-radius: var(--container-radius);
+  box-shadow: inset 0 0 0 3.375em rgba(255, 255, 255, 0.1), 0 0 0 0.625em rgba(255, 255, 255, 0.1), 0 0 0 1.25em rgba(255, 255, 255, 0.1);
+  display: flex;
+  transform: translate3d(0, 0, 0);
+  transition: transform var(--circle-transition);
+  will-change: transform;
+  pointer-events: none;
+}
+
+.theme-switch__sun-moon-container {
+  pointer-events: auto;
+  position: relative;
+  z-index: 2;
+  width: var(--sun-moon-diameter);
+  height: var(--sun-moon-diameter);
+  margin: auto;
+  border-radius: var(--container-radius);
+  background-color: var(--sun-bg);
+  box-shadow: 0.062em 0.062em 0.062em 0em rgba(254, 255, 239, 0.61) inset, 0em -0.062em 0.062em 0em #a1872a inset;
+  filter: drop-shadow(0.062em 0.125em 0.125em rgba(0, 0, 0, 0.25));
+  overflow: hidden;
+  transition: background-color var(--transition);
+  will-change: background-color;
+}
+
+.theme-switch__moon {
+  transform: translate3d(100%, 0, 0);
+  width: 100%;
+  height: 100%;
+  background-color: var(--moon-bg);
+  border-radius: inherit;
+  box-shadow: 0.062em 0.062em 0.062em 0em rgba(254, 255, 239, 0.61) inset, 0em -0.062em 0.062em 0em #969696 inset;
+  transition: transform var(--transition);
+  will-change: transform;
+  position: relative;
+}
+
+.theme-switch__spot {
+  position: absolute;
+  top: 0.75em;
+  left: 0.312em;
+  width: 0.75em;
+  height: 0.75em;
+  border-radius: var(--container-radius);
+  background-color: var(--spot-color);
+  box-shadow: 0em 0.0312em 0.062em rgba(0, 0, 0, 0.25) inset;
+}
+
+.theme-switch__spot:nth-of-type(2) {
+  width: 0.375em;
+  height: 0.375em;
+  top: 0.937em;
+  left: 1.375em;
+}
+
+.theme-switch__spot:nth-last-of-type(3) {
+  width: 0.25em;
+  height: 0.25em;
+  top: 0.312em;
+  left: 0.812em;
+}
+
+.theme-switch__clouds {
+  width: 1.25em;
+  height: 1.25em;
+  background-color: var(--clouds-color);
+  border-radius: var(--container-radius);
+  position: absolute;
+  bottom: -0.625em;
+  left: 0.312em;
+  box-shadow: 0.937em 0.312em var(--clouds-color), -0.312em -0.312em var(--back-clouds-color), 1.437em 0.375em var(--clouds-color), 0.5em -0.125em var(--back-clouds-color), 2.187em 0 var(--clouds-color), 1.25em -0.062em var(--back-clouds-color), 2.937em 0.312em var(--clouds-color), 2em -0.312em var(--back-clouds-color), 3.625em -0.062em var(--clouds-color), 2.625em 0em var(--back-clouds-color), 4.5em -0.312em var(--clouds-color), 3.375em -0.437em var(--back-clouds-color), 4.625em -1.75em 0 0.437em var(--clouds-color), 4em -0.625em var(--back-clouds-color), 4.125em -2.125em 0 0.437em var(--back-clouds-color);
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+  transition: transform var(--transition), opacity var(--transition);
+  will-change: transform, opacity;
+}
+
+.theme-switch__stars-container {
+  position: absolute;
+  color: var(--stars-color);
+  top: 50%;
+  left: 0.312em;
+  width: 2.75em;
+  height: auto;
+  transform: translate3d(0, -140%, 0);
+  opacity: 0;
+  transition: transform var(--transition), opacity var(--transition);
+  will-change: transform, opacity;
+}
+
+.theme-switch__stars-container svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Acciones y Estados de Activación (Procesados en GPU sin relayout) */
+
+.theme-switch__checkbox:checked + .theme-switch__container {
+  background-color: var(--container-night-bg);
+}
+
+.theme-switch__checkbox:checked + .theme-switch__container .theme-switch__circle-container {
+  transform: translate3d(3.125em, 0, 0);
+}
+
+.theme-switch__checkbox:checked + .theme-switch__container .theme-switch__circle-container:hover {
+  transform: translate3d(2.938em, 0, 0);
+}
+
+.theme-switch__circle-container:hover {
+  transform: translate3d(0.187em, 0, 0);
+}
+
+.theme-switch__checkbox:checked + .theme-switch__container .theme-switch__moon {
+  transform: translate3d(0, 0, 0);
+}
+
+.theme-switch__checkbox:checked + .theme-switch__container .theme-switch__clouds {
+  transform: translate3d(0, 3.5em, 0);
+  opacity: 0;
+}
+
+.theme-switch__checkbox:checked + .theme-switch__container .theme-switch__stars-container {
+  transform: translate3d(0, -50%, 0);
+  opacity: 1;
+}
+
+/* 7. Movimiento Reducido Estricto (WCAG 2.2 SC 2.3.3 Animation from Interactions) */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* 8. Componentes de Interfaz Amigables, Pulidos y de Baja Sobrecarga Sensorial */
+@layer components {
+  .uiverse-bento-card {
+    background: #ffffff;
+    border: 1px solid #D5E2EE;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 16px -2px rgba(0, 43, 73, 0.05), 0 2px 4px -1px rgba(0, 43, 73, 0.03);
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
+  }
+
+  .uiverse-bento-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -4px rgba(0, 43, 73, 0.10), 0 4px 10px -4px rgba(0, 43, 73, 0.05);
+    border-color: rgba(0, 43, 73, 0.28);
+  }
+
+  .uiverse-btn-tactile {
+    min-height: 44px;
+    min-width: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1.25rem;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .uiverse-btn-tactile:active {
+    transform: scale(0.98);
+  }
+
+  .uiverse-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.625rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 9999px;
+  }
+}
+
+/* 9. Textos accesibles ocultos para lectores de pantalla */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only-focusable:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0.75rem 1.5rem;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  z-index: 9999;
+}
+
+/* ==========================================================================
+   10. MODOS DE DALTONISMO (FILTROS SVG + PALETAS OKABE-ITO + INDICADORES DE BORDE)
+   ========================================================================== */
+
+/* Filtros SVG sobre #nexo-cb-canvas (nunca sobre html/body para preservar position: fixed) */
+html.cb-protanopia #nexo-cb-canvas {
+  filter: url(#nexo-cb-protanopia);
+}
+
+html.cb-deuteranopia #nexo-cb-canvas {
+  filter: url(#nexo-cb-deuteranopia);
+}
+
+html.cb-tritanopia #nexo-cb-canvas {
+  filter: url(#nexo-cb-tritanopia);
+}
+
+/* Realce de foco y bordes de tarjetas distintivos por modo (Light & Dark/HC) */
+html.cb-protanopia *:focus-visible {
+  outline-color: #0072B2 !important;
+  box-shadow: 0 0 0 4px rgba(213, 94, 0, 0.45) !important;
+}
+
+html.cb-deuteranopia *:focus-visible {
+  outline-color: #4F46E5 !important;
+  box-shadow: 0 0 0 4px rgba(230, 159, 0, 0.45) !important;
+}
+
+html.cb-tritanopia *:focus-visible {
+  outline-color: #BE185D !important;
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.45) !important;
+}
+
+html.cb-protanopia .uiverse-bento-card {
+  border-color: #0072B2 !important;
+}
+
+html.cb-deuteranopia .uiverse-bento-card {
+  border-color: #4F46E5 !important;
+  border-style: solid !important;
+}
+
+html.cb-tritanopia .uiverse-bento-card {
+  border-color: #0F766E !important;
+}
+
+html.high-contrast.cb-protanopia .uiverse-bento-card {
+  border-color: #38BDF8 !important;
+}
+
+html.high-contrast.cb-deuteranopia .uiverse-bento-card {
+  border-color: #A78BFA !important;
+  border-style: solid !important;
+}
+
+html.high-contrast.cb-tritanopia .uiverse-bento-card {
+  border-color: #FB7185 !important;
+}
+
+/* 10.1 Protanopia (déficit rojo): Rojo -> Vermilion/Naranjo sólido; Verde -> Azul sólido; Ámbar -> Amarillo alto contraste */
+html.cb-protanopia .bg-red-50,
+html.cb-protanopia .bg-red-100 {
+  background-color: #FFF1E6 !important;
+  color: #9A3412 !important;
+  border-color: #D55E00 !important;
+  border-style: solid !important;
+  border-width: 2px !important;
+}
+
+html.cb-protanopia .bg-red-600 {
+  background-color: #D55E00 !important;
+}
+
+html.cb-protanopia .text-red-600,
+html.cb-protanopia .text-red-700,
+html.cb-protanopia .text-red-800,
+html.cb-protanopia .text-red-900 {
+  color: #9A3412 !important;
+}
+
+html.cb-protanopia .border-red-200,
+html.cb-protanopia .border-red-300 {
+  border-color: #D55E00 !important;
+  border-style: solid !important;
+}
+
+html.cb-protanopia .bg-emerald-50,
+html.cb-protanopia .bg-emerald-50\/80,
+html.cb-protanopia .bg-emerald-100 {
+  background-color: #E6F2FA !important;
+  color: #004473 !important;
+  border-color: #0072B2 !important;
+  border-style: solid !important;
+}
+
+html.cb-protanopia .bg-emerald-600 {
+  background-color: #0072B2 !important;
+}
+
+html.cb-protanopia .text-emerald-600,
+html.cb-protanopia .text-emerald-700,
+html.cb-protanopia .text-emerald-800,
+html.cb-protanopia .text-emerald-900 {
+  color: #004473 !important;
+}
+
+html.cb-protanopia .border-emerald-200,
+html.cb-protanopia .border-emerald-300 {
+  border-color: #0072B2 !important;
+  border-style: solid !important;
+}
+
+html.cb-protanopia .bg-amber-50,
+html.cb-protanopia .bg-amber-50\/70,
+html.cb-protanopia .bg-amber-100 {
+  background-color: #FEF9C3 !important;
+  color: #713F12 !important;
+  border-color: #B45309 !important;
+  border-style: solid !important;
+  border-width: 2px !important;
+}
+
+html.cb-protanopia .bg-amber-500 {
+  background-color: #E69F00 !important;
+}
+
+html.cb-protanopia .text-amber-600,
+html.cb-protanopia .text-amber-700,
+html.cb-protanopia .text-amber-800,
+html.cb-protanopia .text-amber-900 {
+  color: #713F12 !important;
+}
+
+/* 10.2 Deuteranopia (déficit verde): Rojo -> Vermilion sólido; Verde -> Azul sólido; Ámbar -> Dorado sólido; Info -> Índigo */
+html.cb-deuteranopia .bg-red-50,
+html.cb-deuteranopia .bg-red-100 {
+  background-color: #FFF0E5 !important;
+  color: #9A3412 !important;
+  border-color: #D55E00 !important;
+  border-style: solid !important;
+  border-width: 2px !important;
+}
+
+html.cb-deuteranopia .bg-red-600 {
+  background-color: #D55E00 !important;
+}
+
+html.cb-deuteranopia .text-red-600,
+html.cb-deuteranopia .text-red-700,
+html.cb-deuteranopia .text-red-800,
+html.cb-deuteranopia .text-red-900 {
+  color: #9A3412 !important;
+}
+
+html.cb-deuteranopia .border-red-200,
+html.cb-deuteranopia .border-red-300 {
+  border-color: #D55E00 !important;
+  border-style: solid !important;
+}
+
+html.cb-deuteranopia .bg-emerald-50,
+html.cb-deuteranopia .bg-emerald-50\/80,
+html.cb-deuteranopia .bg-emerald-100 {
+  background-color: #E5F3FC !important;
+  color: #003F6B !important;
+  border-color: #0072B2 !important;
+  border-style: solid !important;
+  border-width: 2px !important;
+}
+
+html.cb-deuteranopia .bg-emerald-600 {
+  background-color: #0072B2 !important;
+}
+
+html.cb-deuteranopia .text-emerald-600,
+html.cb-deuteranopia .text-emerald-700,
+html.cb-deuteranopia .text-emerald-800,
+html.cb-deuteranopia .text-emerald-900 {
+  color: #003F6B !important;
+}
+
+html.cb-deuteranopia .border-emerald-200,
+html.cb-deuteranopia .border-emerald-300 {
+  border-color: #0072B2 !important;
+  border-style: solid !important;
+}
+
+html.cb-deuteranopia .bg-amber-50,
+html.cb-deuteranopia .bg-amber-50\/70,
+html.cb-deuteranopia .bg-amber-100 {
+  background-color: #FEF3C7 !important;
+  color: #78350F !important;
+  border-color: #B45309 !important;
+  border-style: double !important;
+  border-width: 3px !important;
+}
+
+html.cb-deuteranopia .bg-amber-500 {
+  background-color: #E69F00 !important;
+}
+
+html.cb-deuteranopia .text-amber-600,
+html.cb-deuteranopia .text-amber-700,
+html.cb-deuteranopia .text-amber-800,
+html.cb-deuteranopia .text-amber-900 {
+  color: #78350F !important;
+}
+
+html.cb-deuteranopia .bg-sky-50,
+html.cb-deuteranopia .bg-sky-100,
+html.cb-deuteranopia .bg-blue-50,
+html.cb-deuteranopia .bg-blue-100 {
+  background-color: #EEF2FF !important;
+  color: #312E81 !important;
+  border-color: #4F46E5 !important;
+}
+
+/* 10.3 Tritanopia (déficit azul-amarillo): Rojo -> Magenta sólido; Verde -> Cian profundo sólido; Ámbar -> Coral sólido; Azul -> Pizarra oscura */
+html.cb-tritanopia .bg-red-50,
+html.cb-tritanopia .bg-red-100 {
+  background-color: #FCE7F3 !important;
+  color: #831843 !important;
+  border-color: #BE185D !important;
+  border-style: solid !important;
+  border-width: 2px !important;
+}
+
+html.cb-tritanopia .bg-red-600 {
+  background-color: #BE185D !important;
+}
+
+html.cb-tritanopia .text-red-600,
+html.cb-tritanopia .text-red-700,
+html.cb-tritanopia .text-red-800,
+html.cb-tritanopia .text-red-900 {
+  color: #831843 !important;
+}
+
+html.cb-tritanopia .border-red-200,
+html.cb-tritanopia .border-red-300 {
+  border-color: #BE185D !important;
+  border-style: solid !important;
+}
+
+html.cb-tritanopia .bg-emerald-50,
+html.cb-tritanopia .bg-emerald-50\/80,
+html.cb-tritanopia .bg-emerald-100 {
+  background-color: #CCFBF1 !important;
+  color: #115E59 !important;
+  border-color: #0F766E !important;
+  border-style: solid !important;
+}
+
+html.cb-tritanopia .bg-emerald-600 {
+  background-color: #0F766E !important;
+}
+
+html.cb-tritanopia .text-emerald-600,
+html.cb-tritanopia .text-emerald-700,
+html.cb-tritanopia .text-emerald-800,
+html.cb-tritanopia .text-emerald-900 {
+  color: #115E59 !important;
+}
+
+html.cb-tritanopia .border-emerald-200,
+html.cb-tritanopia .border-emerald-300 {
+  border-color: #0F766E !important;
+  border-style: solid !important;
+}
+
+html.cb-tritanopia .bg-amber-50,
+html.cb-tritanopia .bg-amber-50\/70,
+html.cb-tritanopia .bg-amber-100 {
+  background-color: #FFEDD5 !important;
+  color: #9A3412 !important;
+  border-color: #D55E00 !important;
+  border-style: solid !important;
+  border-width: 2px !important;
+}
+
+html.cb-tritanopia .bg-amber-500 {
+  background-color: #D55E00 !important;
+}
+
+html.cb-tritanopia .text-amber-600,
+html.cb-tritanopia .text-amber-700,
+html.cb-tritanopia .text-amber-800,
+html.cb-tritanopia .text-amber-900 {
+  color: #9A3412 !important;
+}
+
+html.cb-tritanopia .bg-sky-50,
+html.cb-tritanopia .bg-sky-100,
+html.cb-tritanopia .bg-blue-50,
+html.cb-tritanopia .bg-blue-100 {
+  background-color: #E2E8F0 !important;
+  color: #0F172A !important;
+  border-color: #334155 !important;
+}
+
+html.cb-tritanopia .bg-sky-500 {
+  background-color: #0E7490 !important;
+}
+
+html.cb-tritanopia .text-sky-700,
+html.cb-tritanopia .text-sky-900,
+html.cb-tritanopia .text-blue-700 {
+  color: #0F172A !important;
+}
+
+/* 10.4 Coexistencia limpia Alto Contraste + Modos de Daltonismo */
+html.high-contrast.cb-protanopia .bg-red-50,
+html.high-contrast.cb-protanopia .bg-red-100,
+html.high-contrast.cb-deuteranopia .bg-red-50,
+html.high-contrast.cb-deuteranopia .bg-red-100 {
+  background-color: #1E293B !important;
+  color: #FF9F68 !important;
+  border-color: #FF9F68 !important;
+  border-style: solid !important;
+}
+
+html.high-contrast.cb-protanopia .text-red-600,
+html.high-contrast.cb-protanopia .text-red-700,
+html.high-contrast.cb-deuteranopia .text-red-600,
+html.high-contrast.cb-deuteranopia .text-red-700 {
+  color: #FF9F68 !important;
+}
+
+html.high-contrast.cb-protanopia .bg-emerald-50,
+html.high-contrast.cb-protanopia .bg-emerald-100,
+html.high-contrast.cb-deuteranopia .bg-emerald-50,
+html.high-contrast.cb-deuteranopia .bg-emerald-100 {
+  background-color: #1E293B !important;
+  color: #7DD3FC !important;
+  border-color: #7DD3FC !important;
+  border-style: solid !important;
+}
+
+html.high-contrast.cb-protanopia .text-emerald-600,
+html.high-contrast.cb-protanopia .text-emerald-700,
+html.high-contrast.cb-deuteranopia .text-emerald-600,
+html.high-contrast.cb-deuteranopia .text-emerald-700 {
+  color: #7DD3FC !important;
+}
+
+html.high-contrast.cb-protanopia .bg-amber-50,
+html.high-contrast.cb-protanopia .bg-amber-100,
+html.high-contrast.cb-deuteranopia .bg-amber-50,
+html.high-contrast.cb-deuteranopia .bg-amber-100 {
+  background-color: #1E293B !important;
+  color: #FDE047 !important;
+  border-color: #FDE047 !important;
+  border-style: solid !important;
+}
+
+html.high-contrast.cb-tritanopia .bg-red-50,
+html.high-contrast.cb-tritanopia .bg-red-100 {
+  background-color: #1E293B !important;
+  color: #F472B6 !important;
+  border-color: #F472B6 !important;
+  border-style: solid !important;
+}
+
+html.high-contrast.cb-tritanopia .bg-emerald-50,
+html.high-contrast.cb-tritanopia .bg-emerald-100 {
+  background-color: #1E293B !important;
+  color: #5EEAD4 !important;
+  border-color: #5EEAD4 !important;
+  border-style: solid !important;
+}
+
+html.high-contrast.cb-tritanopia .bg-amber-50,
+html.high-contrast.cb-tritanopia .bg-amber-100 {
+  background-color: #1E293B !important;
+  color: #FDBA74 !important;
+  border-color: #FDBA74 !important;
+  border-style: solid !important;
+}
+
+html.high-contrast.cb-protanopia *:focus-visible {
+  outline-color: #7DD3FC !important;
+  box-shadow: 0 0 0 5px rgba(125, 211, 252, 0.45) !important;
+}
+
+html.high-contrast.cb-deuteranopia *:focus-visible {
+  outline-color: #FDE047 !important;
+  box-shadow: 0 0 0 5px rgba(253, 224, 71, 0.45) !important;
+}
+
+html.high-contrast.cb-tritanopia *:focus-visible {
+  outline-color: #5EEAD4 !important;
+  box-shadow: 0 0 0 5px rgba(94, 234, 212, 0.45) !important;
+}
+
+/* ==========================================================================
+   11. LECTURA CLARA Y RESUMIDA (W3C COGA)
+   ========================================================================== */
+html.clear-reading-mode body {
+  letter-spacing: 0.015em;
+  line-height: 1.75;
+}
+
+html.clear-reading-mode p,
+html.clear-reading-mode li {
+  line-height: 1.8 !important;
+  margin-bottom: 0.55rem;
+}
+
+html.clear-reading-mode .uiverse-bento-card,
+html.clear-reading-mode article {
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html.clear-reading-mode .uiverse-bento-card:hover,
+html.clear-reading-mode article:hover {
+  transform: none !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
+}
+
+html.clear-reading-mode .uiverse-status-pill {
+  box-shadow: none !important;
+}
+
+/* En Lectura Clara, todas las superficies translúcidas pasan a sólidas y sin desenfoque */
+html.clear-reading-mode .nexo-glass-bar,
+html.clear-reading-mode .nexo-glass-panel,
+html.clear-reading-mode .nexo-glass-sidebar,
+html.clear-reading-mode .nexo-glass-modal,
+html.clear-reading-mode .nexo-glass-header,
+html.clear-reading-mode .nexo-glass-footer,
+html.clear-reading-mode .nexo-glass-backdrop,
+html.clear-reading-mode .nexo-glass-on-dark {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html.clear-reading-mode:not(.high-contrast) .nexo-clean-blue-canvas,
+html.clear-reading-mode:not(.high-contrast) .nexo-sim-shell {
+  background-color: #F8FAFC !important;
+  background-image: none !important;
+}
+
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-bar,
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-panel,
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-sidebar,
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-modal,
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-header,
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-footer {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: none !important;
+}
+
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-on-dark {
+  background-color: #083A5E !important;
+  border-color: #60A5FA !important;
+  box-shadow: none !important;
+}
+
+html.clear-reading-mode:not(.high-contrast) .nexo-glass-backdrop {
+  background-color: rgba(0, 27, 46, 0.68) !important;
+}
+
+/* ==========================================================================
+   12. DESPLAZAMIENTO TÁCTIL FLUIDO Y ERGONOMÍA RESPONSIVE (-webkit-overflow-scrolling)
+   ========================================================================== */
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+}
+
+@media (max-width: 1024px) {
+  .overflow-x-auto {
+    scrollbar-width: thin;
+    overscroll-behavior-x: contain;
+  }
+}
+
+/* Estabilidad móvil al combinar xlarge + OpenDyslexic + Alto Contraste + Lectura Clara */
+#accessibility-panel {
+  max-width: 100vw;
+}
+
+#accessibility-panel [role="dialog"] {
+  max-width: calc(100vw - 1.5rem);
+}
+
+#accessibility-panel .a11y-toggle-tile,
+#accessibility-panel select,
+#accessibility-panel button {
+  min-width: 0;
+  max-width: 100%;
+}
+
+html.font-size-xlarge #accessibility-panel > button > span:first-of-type,
+html.font-dyslexic #accessibility-panel > button > span:first-of-type {
+  font-size: min(0.8125rem, 13.5px) !important;
+  letter-spacing: 0.01em !important;
+  word-spacing: 0.03em !important;
+}
+
+html.font-dyslexic .theme-switch,
+html.font-dyslexic .theme-switch * {
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+  line-height: normal !important;
+}
+
+@media (max-width: 440px) {
+  html.font-size-xlarge.font-dyslexic #accessibility-panel .a11y-tiles-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  html.font-size-xlarge,
+  html.font-size-xlarge body,
+  html.font-dyslexic,
+  html.font-dyslexic body,
+  html.clear-reading-mode,
+  html.clear-reading-mode body {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  html.font-size-xlarge header,
+  html.font-dyslexic header,
+  html.clear-reading-mode header,
+  html.font-size-xlarge main,
+  html.font-dyslexic main,
+  html.clear-reading-mode main {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  html.font-size-xlarge main :where(p, li, h1, h2, h3, h4),
+  html.font-dyslexic main :where(p, li, h1, h2, h3, h4),
+  html.clear-reading-mode main :where(p, li, h1, h2, h3, h4) {
+    overflow-wrap: break-word;
+    max-width: 100%;
+  }
+
+  html.font-size-xlarge main :where(a, button, span),
+  html.font-dyslexic main :where(a, button, span),
+  html.clear-reading-mode main :where(a, button, span) {
+    overflow-wrap: break-word;
+  }
+
+  html.font-size-xlarge.font-dyslexic #nexo-mobile-dropdown-menu [role="status"] {
+    font-size: 0.7rem !important;
+    letter-spacing: 0.01em !important;
+    word-spacing: 0.03em !important;
+  }
+}
+
+/* ==========================================================================
+   13. BANNER INSTITUCIONAL METALIZADO, CUADRÍCULA Y SPOTLIGHT BEAM
+   ========================================================================== */
+.duoc-banner-metallic {
+  background-color: #002B49;
+  background-image:
+    linear-gradient(155deg, rgba(191, 219, 254, 0.14) 0%, rgba(255, 255, 255, 0.03) 40%, rgba(0, 18, 36, 0.16) 100%),
+    linear-gradient(180deg, #002B49 0%, #083D64 56%, #04253D 100%);
+  border-top: 1px solid rgba(191, 219, 254, 0.22);
+  border-bottom: 1px solid rgba(191, 219, 254, 0.14);
+}
+
+/* Sistema visual azul limpio con glassmorphism discreto para barras, navegación y modales */
+.nexo-clean-blue-canvas {
+  background-color: var(--nexo-blue-canvas);
+  background-image: linear-gradient(180deg, #EAF2FB 0%, #F3F7FC 24%, #F7FAFD 100%);
+}
+
+.nexo-glass-bar {
+  background-color: var(--nexo-glass-bar-bg);
+  backdrop-filter: blur(12px) saturate(125%);
+  -webkit-backdrop-filter: blur(12px) saturate(125%);
+  border-color: rgba(191, 212, 232, 0.90);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 1px 2px rgba(0, 43, 73, 0.05);
+}
+
+.nexo-glass-panel {
+  background-color: var(--nexo-glass-panel-bg);
+  backdrop-filter: blur(14px) saturate(120%);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  border-color: rgba(191, 212, 232, 0.92);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.90), 0 18px 38px -12px rgba(0, 43, 73, 0.16);
+}
+
+.nexo-glass-sidebar {
+  background-color: var(--nexo-glass-sidebar-bg);
+  backdrop-filter: blur(10px) saturate(115%);
+  -webkit-backdrop-filter: blur(10px) saturate(115%);
+  border-color: rgba(203, 221, 238, 0.92);
+}
+
+.nexo-glass-modal {
+  background-color: var(--nexo-glass-modal-bg);
+  backdrop-filter: blur(10px) saturate(115%);
+  -webkit-backdrop-filter: blur(10px) saturate(115%);
+  border-color: rgba(186, 209, 231, 0.95);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 24px 48px -16px rgba(0, 32, 60, 0.24);
+}
+
+.nexo-glass-header,
+.nexo-glass-footer {
+  background-color: rgba(245, 249, 255, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-color: #D5E2EE;
+}
+
+.nexo-glass-backdrop {
+  background-color: rgba(0, 27, 46, 0.48);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.nexo-glass-on-dark {
+  background-color: rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(8px) saturate(120%);
+  -webkit-backdrop-filter: blur(8px) saturate(120%);
+  border-color: rgba(219, 234, 254, 0.24);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.nexo-sim-shell {
+  background-color: var(--nexo-blue-canvas);
+}
+
+.nexo-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 1) 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: 0.06;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(0, 0, 0, 0.45) 70%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(0, 0, 0, 0.45) 70%,
+    transparent 100%
+  );
+}
+
+@keyframes nexoBeamSlide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.nexo-spotlight-beam {
+  position: relative;
+}
+
+.nexo-spotlight-beam::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 55%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #002B49, #FFB800, transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.nexo-spotlight-beam:focus-within::after {
+  opacity: 1;
+  animation: nexoBeamSlide 2.2s linear infinite;
+}
+
+html.reduced-motion .nexo-spotlight-beam:focus-within::after {
+  animation: none !important;
+  width: 100%;
+}
+
+/* ==========================================================================
+   14. CROSSFADE DE VISTAS, SHARED ELEMENT Y DOCK MAGNIFICATION
+   ========================================================================== */
+@keyframes nexoCrossfadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes nexoCrossfadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes nexoModalBodyEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html.nexo-vt-crossfade::view-transition-old(root),
+html.nexo-vt-shared::view-transition-old(root) {
+  animation: nexoCrossfadeOut 190ms ease-out both;
+}
+
+html.nexo-vt-crossfade::view-transition-new(root),
+html.nexo-vt-shared::view-transition-new(root) {
+  animation: nexoCrossfadeIn 190ms ease-out both;
+}
+
+html.nexo-vt-shared::view-transition-group(nexo-guide-title) {
+  animation-duration: 210ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.nexo-view-crossfade {
+  animation: nexoCrossfadeIn 190ms ease-out both;
+}
+
+.nexo-modal-body-enter {
+  animation: nexoModalBodyEnter 210ms ease-out both;
+}
+
+.nexo-mobile-drawer {
+  transition:
+    grid-template-rows 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nexo-mobile-drawer-panel {
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item {
+    transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    transform-origin: center bottom;
+    will-change: transform;
+  }
+
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:hover,
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:focus-visible {
+    transform: scale(1.10);
+    z-index: 2;
+  }
+
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:has(+ .nexo-dock-item:hover),
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:has(+ .nexo-dock-item:focus-visible),
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:hover + .nexo-dock-item,
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:focus-visible + .nexo-dock-item {
+    transform: scale(1.04);
+    z-index: 1;
+  }
+
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:has(+ .nexo-dock-item + .nexo-dock-item:hover),
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:has(+ .nexo-dock-item + .nexo-dock-item:focus-visible),
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:hover + .nexo-dock-item + .nexo-dock-item,
+  html:not(.reduced-motion) .nexo-dock .nexo-dock-item:focus-visible + .nexo-dock-item + .nexo-dock-item {
+    transform: scale(1.015);
+  }
+}
+
+html.reduced-motion .nexo-view-crossfade,
+html.reduced-motion .nexo-modal-body-enter,
+html.reduced-motion .nexo-mobile-drawer,
+html.reduced-motion .nexo-mobile-drawer-panel,
+html.reduced-motion .duoc-banner-metallic,
+html.reduced-motion .nexo-dock .nexo-dock-item,
+html.reduced-motion::view-transition-old(root),
+html.reduced-motion::view-transition-new(root),
+html.reduced-motion::view-transition-group(nexo-guide-title) {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nexo-spotlight-beam:focus-within::after {
+    animation: none !important;
+    width: 100%;
+  }
+
+  .nexo-view-crossfade,
+  .nexo-modal-body-enter,
+  .nexo-mobile-drawer,
+  .nexo-mobile-drawer-panel,
+  .duoc-banner-metallic,
+  .nexo-dock .nexo-dock-item,
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  ::view-transition-group(nexo-guide-title) {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Protección contra deformación de íconos y adaptabilidad fluida desde pantallas de 12 pulgadas (1024px–1366px) */
+button svg,
+a svg,
+[role="tab"] svg,
+[role="menuitem"] svg {
+  flex-shrink: 0;
+}
+
+@media (min-width: 1024px) and (max-width: 1366px) {
+  :root {
+    --nexo-container-px: 1.5rem;
+    --nexo-banner-title: clamp(1.5rem, 2.3vw, 2rem);
+  }
+}
+
+/* Tablas semánticas del Visor de Calendario Académico (WCAG 2.2 AA & Alto Contraste) */
+.nexo-calendar-table th,
+.nexo-calendar-table td {
+  border-color: #cbd5e1;
+}
+
+html.high-contrast .nexo-calendar-table {
+  background-color: #0b1220 !important;
+  color: #f8fafc !important;
+}
+
+html.high-contrast .nexo-calendar-table thead tr {
+  background-color: #0f172a !important;
+}
+
+html.high-contrast .nexo-calendar-table thead th {
+  background-color: #0f172a !important;
+  color: #ffb81c !important;
+  border-color: #94a3b8 !important;
+}
+
+html.high-contrast .nexo-calendar-table tbody tr {
+  background-color: #0b1220 !important;
+  border-color: #64748b !important;
+}
+
+html.high-contrast .nexo-calendar-table tbody tr:hover {
+  background-color: #162238 !important;
+}
+
+html.high-contrast .nexo-calendar-table tbody th,
+html.high-contrast .nexo-calendar-table tbody td {
+  color: #f8fafc !important;
+  border-color: #64748b !important;
+}
+
+html.high-contrast .nexo-calendar-table .nexo-calendar-single-chip,
+html.high-contrast .nexo-calendar-table .nexo-calendar-date-chip {
+  background-color: #1e293b !important;
+  color: #ffb81c !important;
+  border-color: #ffb81c !important;
+}
+
+html.high-contrast .nexo-mini-calendar-popover {
+  background-color: #0b1220 !important;
+  border-color: #ffb81c !important;
+  color: #ffffff !important;
+}
+
+html.high-contrast .nexo-mini-calendar-popover > div:first-child {
+  background-color: #0f172a !important;
+  border-color: #475569 !important;
+}
+
+
+
+
